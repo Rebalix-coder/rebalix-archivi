@@ -423,3 +423,24 @@ Running build in Cleve
 2026-11-23 07:43  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (72eea1c4) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
 2026-11-23 07:43  [heartbeat] inviato (errori=1)
 2026-11-23 07:44  === giro completato (1 errori) ===
+2026-11-30 07:40  === giro 2026-W49 avviato (dry=False) ===
+2026-11-30 07:40  [baskets:xspu] ok — 369/503 titoli, active share 57.0%
+2026-11-30 07:40  [baskets:world] ok — 455/1251 titoli, active share 64.1%
+2026-11-30 07:40  [td] ok — 1603 punti comuni, fine 2026-11-27, scarti +15pb, +20pb, +21pb, +23pb
+2026-11-30 07:40  [xeon] ok — 11 semestri, ultimo 2026-07-01 → 78.08%
+2026-11-30 07:40  [hybrid] ok — 738 titoli fisici, USA 0.4%; scarto vs fisico +42 pb/a su 496 sedute
+2026-11-30 07:43  [deploy] [31m+ 0[39m
+2026-11-30 07:43  [deploy] 
+2026-11-30 07:43  [deploy] [36m [2m❯[22m __tests__/ingest-lgim-esecuzione.test.ts:[2m90:22[22m[39m
+2026-11-30 07:43  [deploy] 
+2026-11-30 07:43  [deploy] 
+2026-11-30 07:43  [deploy] [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+2026-11-30 07:43  [deploy] 
+2026-11-30 07:43  [deploy] 
+2026-11-30 07:43  [deploy] [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m325 passed[39m[22m[90m (326)[39m
+2026-11-30 07:43  [deploy] [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3768 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (3770)[39m
+2026-11-30 07:43  [deploy] [2m   Start at [22m 07:42:08
+2026-11-30 07:43  [deploy] [2m   Duration [22m 98.10s[2m (transform 17.06s, setup 36.94s, import 30.86s, tests 168.13s, environment 49ms)[22m
+2026-11-30 07:43  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (0cd6f71f) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2026-11-30 07:43  [heartbeat] inviato (errori=1)
+2026-11-30 07:43  === giro completato (1 errori) ===
