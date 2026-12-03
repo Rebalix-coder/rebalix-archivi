@@ -320,3 +320,27 @@
 2026-11-26 08:30  liste invariate rispetto al giro precedente — indice fermo, nessun deploy
 2026-11-26 08:30  [heartbeat] inviato (200)
 2026-11-26 08:30  === giro completato (invariato) ===
+2026-12-03 08:30  === giro 2026-12 avviato (dry=False) ===
+2026-12-03 08:30  [fineco] ok: 481 ISIN
+2026-12-03 08:30  [moneyfarm] ok: 810 ISIN
+2026-12-03 08:30  [bgsaxo] ok: 255 ISIN
+2026-12-03 08:30  !! [directa] HTTP Error 410: Gone — TENGO il dato del giro precedente
+2026-12-03 08:30  !! [xtb] PDF Tabella OMI non trovato nella pagina documenti XTB — TENGO il dato del giro precedente
+2026-12-03 08:30  [diff] fineco: +4 −1
+2026-12-03 08:30  indice rigenerato: 2470 ISIN, 2126 nomi; counts {'fineco': 481, 'directa': 859, 'bgsaxo': 255, 'moneyfarm': 810}
+2026-12-03 08:30  [deploy] commit dei dati rigenerati
+2026-12-03 08:33  [deploy] [31m+ 0[39m
+2026-12-03 08:33  [deploy] 
+2026-12-03 08:33  [deploy] [36m [2m❯[22m __tests__/ingest-lgim-esecuzione.test.ts:[2m90:22[22m[39m
+2026-12-03 08:33  [deploy] 
+2026-12-03 08:33  [deploy] 
+2026-12-03 08:33  [deploy] [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+2026-12-03 08:33  [deploy] 
+2026-12-03 08:33  [deploy] 
+2026-12-03 08:33  [deploy] [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m327 passed[39m[22m[90m (328)[39m
+2026-12-03 08:33  [deploy] [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3778 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (3780)[39m
+2026-12-03 08:33  [deploy] [2m   Start at [22m 08:31:32
+2026-12-03 08:33  [deploy] [2m   Duration [22m 97.10s[2m (transform 16.36s, setup 37.03s, import 29.67s, tests 166.04s, environment 45ms)[22m
+2026-12-03 08:33  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (e0950b4f) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2026-12-03 08:33  [heartbeat] inviato (200)
+2026-12-03 08:33  === giro completato (3 errori) ===
