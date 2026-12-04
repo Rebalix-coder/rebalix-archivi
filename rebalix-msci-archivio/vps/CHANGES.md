@@ -99,3 +99,24 @@
 
 📗 NUOVA EDIZIONE Calc (Nov 2026): https://www.msci.com/eqb/methodology/meth_docs/MSCI_Index_Calculation_Methodology_Nov2026.pdf
 → scaricarla, leggerla in diff con la base fattuale e aprire la revisione umana (con data) degli articoli che la citano; poi aggiornare EDIZIONI_NOTE e METHODOLOGY in questo script.
+
+## 2026-12-04
+
+📊 Factsheet MSCI World aggiornato al 2026-11-30. Variazioni:
+- constituents: 1248 → 1249
+- top10Pct: 26.58 → 26.4
+- pe: 22.29 → 21.19
+- peFwd: 17.38 → 16.54
+- pb: 4.06 → 3.91
+- divYieldPct: 1.54 → 1.58
+→ aggiornare lib/blog/msci-world-data.ts (asOf, numeri, pesi) e rideployare.
+
+📊 Factsheet MSCI ACWI aggiornato al 2026-11-30 (archivio per il futuro pilastro ACWI / scheda-indice — nessuna pagina da aggiornare oggi).
+- constituents: 2413 → 2414
+- top10Pct: 24.26 → 24.04
+- pe: 20.82 → 19.52
+
+📊 Factsheet MSCI ACWI IMI aggiornato al 2026-11-30 (archivio per il futuro pilastro ACWI / scheda-indice — nessuna pagina da aggiornare oggi).
+- constituents: 8017 → 7993
+- top10Pct: 21.7 → 21.49
+- pe: 21.04 → 19.68

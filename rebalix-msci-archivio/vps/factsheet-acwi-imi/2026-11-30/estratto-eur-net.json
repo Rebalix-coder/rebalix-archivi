@@ -1,0 +1,31 @@
+{
+ "constituents": 7993,
+ "asOf": "2026-11-30",
+ "top10Pct": 21.49,
+ "divYieldPct": 1.71,
+ "pe": 19.68,
+ "peFwd": 14.8,
+ "pb": 3.25,
+ "turnoverPct": 2.62,
+ "sectors": {
+  "Information Technology": 27.38,
+  "Financials": 16.76,
+  "Industrials": 11.31,
+  "Health Care": 9.86,
+  "Consumer Discretionary": 9.39,
+  "Communication Services": 7.1,
+  "Consumer Staples": 5.24,
+  "Energy": 4.17,
+  "Materials": 3.96,
+  "Utilities": 2.57,
+  "Real Estate": 2.27
+ },
+ "countries": {
+  "United States": 63.59,
+  "Japan": 5.65,
+  "United Kingdom": 3.19,
+  "Canada": 3.09,
+  "Taiwan": 3.05,
+  "Other": 21.43
+ }
+}
