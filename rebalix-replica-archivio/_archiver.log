@@ -444,3 +444,24 @@ Running build in Cleve
 2026-11-30 07:43  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (0cd6f71f) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
 2026-11-30 07:43  [heartbeat] inviato (errori=1)
 2026-11-30 07:43  === giro completato (1 errori) ===
+2026-12-07 07:40  === giro 2026-W50 avviato (dry=False) ===
+2026-12-07 07:40  [baskets:xspu] ok — 366/503 titoli, active share 58.9%
+2026-12-07 07:40  [baskets:world] ok — 435/1251 titoli, active share 64.6%
+2026-12-07 07:40  [td] ok — 1608 punti comuni, fine 2026-12-04, scarti +15pb, +20pb, +21pb, +23pb
+2026-12-07 07:40  [xeon] ok — 12 semestri, ultimo 2027-01-01 → 71.29%
+2026-12-07 07:40  !! [hybrid] somma pesi anomala: 0.8754 — TENGO il modulo precedente
+2026-12-07 07:43  [deploy] [31m+ 0[39m
+2026-12-07 07:43  [deploy] 
+2026-12-07 07:43  [deploy] [36m [2m❯[22m __tests__/ingest-lgim-esecuzione.test.ts:[2m90:22[22m[39m
+2026-12-07 07:43  [deploy] 
+2026-12-07 07:43  [deploy] 
+2026-12-07 07:43  [deploy] [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+2026-12-07 07:43  [deploy] 
+2026-12-07 07:43  [deploy] 
+2026-12-07 07:43  [deploy] [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m327 passed[39m[22m[90m (328)[39m
+2026-12-07 07:43  [deploy] [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3778 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (3780)[39m
+2026-12-07 07:43  [deploy] [2m   Start at [22m 07:42:19
+2026-12-07 07:43  [deploy] [2m   Duration [22m 95.95s[2m (transform 16.40s, setup 36.12s, import 30.74s, tests 164.63s, environment 72ms)[22m
+2026-12-07 07:43  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (a603b801) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2026-12-07 07:44  [heartbeat] inviato (errori=2)
+2026-12-07 07:44  === giro completato (2 errori) ===
