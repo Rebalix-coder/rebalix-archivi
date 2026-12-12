@@ -258,3 +258,5 @@
 {"chiave": "2026-12-09|XEON.MI", "symbol": "XEON.MI", "bid": 147.278, "ask": 147.2968, "spread_pct": 0.0128, "aum": 24805167100.0, "price": 151.041}
 {"chiave": "2026-12-10|C3M.MI", "symbol": "C3M.MI", "bid": 124.6, "ask": 124.86, "spread_pct": 0.2085, "aum": 958014780.0, "price": 127.97}
 {"chiave": "2026-12-10|XEON.MI", "symbol": "XEON.MI", "bid": 147.278, "ask": 147.2968, "spread_pct": 0.0128, "aum": 25412263900.0, "price": 151.0785}
+{"chiave": "2026-12-11|C3M.MI", "symbol": "C3M.MI", "bid": 124.6, "ask": 124.86, "spread_pct": 0.2085, "aum": 958014780.0, "price": 127.98}
+{"chiave": "2026-12-11|XEON.MI", "symbol": "XEON.MI", "bid": 147.278, "ask": 147.2968, "spread_pct": 0.0128, "aum": 25412263900.0, "price": 151.0771}

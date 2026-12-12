@@ -9615,3 +9615,61 @@ Error: Command "npm run build" exited with 1
 2026-12-10 10:33  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (d0176b57) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
 2026-12-10 10:33  [heartbeat] inviato (200)
 2026-12-10 10:33  fatto (4 errori)
+2026-12-11 10:30  --- avvio archiviatore Xtrackers  ---
+2026-12-11 10:30  xeq2: dato al 2026-12-08, 0 snapshot nuovi (gia' in archivio)
+2026-12-11 10:30  xeq2: NAV ufficiale, 223 punti
+2026-12-11 10:30  xeq4: dato al 2026-12-08, 0 snapshot nuovi (gia' in archivio)
+2026-12-11 10:30  xeq4: NAV ufficiale, 223 punti
+2026-12-11 10:30  xeq6: dato al 2026-12-08, 0 snapshot nuovi (gia' in archivio)
+2026-12-11 10:30  xeq6: NAV ufficiale, 223 punti
+2026-12-11 10:30  xeq8: dato al 2026-12-08, 0 snapshot nuovi (gia' in archivio)
+2026-12-11 10:30  xeq8: NAV ufficiale, 223 punti
+2026-12-11 10:30  xqui: dato al 2026-12-10, 1 snapshot nuovi
+2026-12-11 10:30  xqui: NAV ufficiale, 4489 punti
+2026-12-11 10:30  xinc: dato al 2026-12-09, 1 snapshot nuovi
+2026-12-11 10:30  xinc: NAV ufficiale, 3978 punti
+2026-12-11 10:30  !! magr archive_ishares: Expecting value: line 1 column 1 (char 0)
+2026-12-11 10:30  !! modr archive_ishares: Expecting value: line 1 column 1 (char 0)
+2026-12-11 10:30  !! macv archive_ishares: Expecting value: line 1 column 1 (char 0)
+2026-12-11 10:30  spread: snapshot 2026-12-11 10:30, 4/11 book validi
+2026-12-11 10:30  !! lookthrough DE000A2T0VU5: nessun dato su it-it/en-lu (ETC oro?) — salto
+2026-12-11 10:30  !! lookthrough IE00BFMKQ930: nessun dato su it-it/en-lu (ETC oro?) — salto
+2026-12-11 10:30  lookthrough LU0290358497: 918 posizioni al 2026-12-04
+2026-12-11 10:30  lookthrough LU2263803533: 422 posizioni al 2026-12-04
+2026-12-11 10:30  lookthrough LU2675291913: 209 posizioni al 2026-12-04
+2026-12-11 10:30  !! fiscalita: nessun link trovato nella pagina — layout DWS cambiato?
+2026-12-11 10:30  [golden] XEQ2.MI: 198 date | cum Yahoo -0.40% vs NAV -0.55% (diff 0.15 pt) | rend. mediano 0.186 pt | livello max 1.75%
+2026-12-11 10:30  [golden] XEQ4.MI: 199 date | cum Yahoo +1.42% vs NAV +1.24% (diff 0.18 pt) | rend. mediano 0.208 pt | livello max 1.83%
+2026-12-11 10:30  [golden] XEQ6.MI: 201 date | cum Yahoo +4.40% vs NAV +3.99% (diff 0.41 pt) | rend. mediano 0.247 pt | livello max 1.92%
+2026-12-11 10:30  [golden] XEQ8.MI: 201 date | cum Yahoo +7.11% vs NAV +6.59% (diff 0.53 pt) | rend. mediano 0.311 pt | livello max 1.99%
+2026-12-11 10:30  [xd-perf] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-performance.ts: 223 sedute dal 2026-01-29, max DD: 20%=-4.16%, 40%=-4.98%, 60%=-5.78%, 80%=-7.74%
+2026-12-11 10:30  /home/rebalix/backups/rebalix-xtrackers-archivio/_scripts/gen_xd_performance.py:74: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2026-12-11 10:30  out[datetime.datetime.utcfromtimestamp(ts / 1000).date().isoformat()] = box[0][0]
+2026-12-11 10:30  /home/rebalix/backups/rebalix-xtrackers-archivio/_scripts/gen_xd_performance.py:67: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2026-12-11 10:30  out[datetime.datetime.utcfromtimestamp(ts).date().isoformat()] = round(c, 4)
+2026-12-11 10:30  [xd-hold] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-holdings.ts (asof 2026-12-08) — 20: swap 0.0%, HY 5.0%+EM 14.9% dei bond | 40: swap 15.88%, HY 5.0%+EM 14.9% dei bond | 60: swap 30.41%, HY 5.0%+EM 14.9% dei bond | 80: swap 43.52%, HY 5.0%+EM 14.9% dei bond
+2026-12-11 10:30  [xd-look] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-lookthrough.ts
+2026-12-11 10:30  controllo 80%: paesi az. top3 [{'nome': "Stati Uniti d'America", 'pct': 60.42}, {'nome': 'Giappone', 'pct': 5.92}, {'nome': 'Taiwan', 'pct': 3.67}]
+2026-12-11 10:30  settori top3 [{'nome': "Tecnologia dell'informazione", 'pct': 27.87}, {'nome': 'Finanza', 'pct': 17.38}, {'nome': 'Prodotti industriali', 'pct': 11.21}]
+2026-12-11 10:30  bond top3 [{'nome': "Stati Uniti d'America", 'pct': 40.89}, {'nome': 'Giappone', 'pct': 7.87}, {'nome': 'Francia', 'pct': 4.83}]
+2026-12-11 10:30  [xd-aum] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-aum.ts: 149 giorni, ultimo (2026-12-11): 20%=2.994M, 40%=3.64M, 60%=7.044M, 80%=6.869M
+2026-12-11 10:30  [xd-tax] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-tax.ts: XEQ wl=0% (alq 26), XQUI wl=13.084% (alq 24.23), semestre 2026-07-01→2026-12-31
+2026-12-11 10:30  [xeon-tax] scritto /home/rebalix/progetti/rebalix/lib/blog/xeon-tax.ts: wl=78.08% → aliquota 15.46% (semestre 2026-07-01→2026-12-31)
+2026-12-11 10:30  [xd-costs] scritto /home/rebalix/progetti/rebalix/lib/blog/xd-costs.ts: XEQ6 0.4% · LS60 0.28% · verificato 2026-12-11
+2026-12-11 10:30  [xd-changes] invariato (25 eventi)
+2026-12-11 10:30  [deploy] commit dei moduli xd
+2026-12-11 10:33  [deploy] [31m+ 0[39m
+2026-12-11 10:33  [deploy] 
+2026-12-11 10:33  [deploy] [36m [2m❯[22m __tests__/ingest-lgim-esecuzione.test.ts:[2m90:22[22m[39m
+2026-12-11 10:33  [deploy] 
+2026-12-11 10:33  [deploy] 
+2026-12-11 10:33  [deploy] [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+2026-12-11 10:33  [deploy] 
+2026-12-11 10:33  [deploy] 
+2026-12-11 10:33  [deploy] [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m328 passed[39m[22m[90m (329)[39m
+2026-12-11 10:33  [deploy] [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3796 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (3798)[39m
+2026-12-11 10:33  [deploy] [2m   Start at [22m 10:32:06
+2026-12-11 10:33  [deploy] [2m   Duration [22m 92.96s[2m (transform 15.57s, setup 35.22s, import 29.04s, tests 159.89s, environment 47ms)[22m
+2026-12-11 10:33  !! [deploy] CANCELLO deploy-prod.sh: exit 1 (6a230f9c) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2026-12-11 10:33  [heartbeat] inviato (200)
+2026-12-11 10:33  fatto (4 errori)
