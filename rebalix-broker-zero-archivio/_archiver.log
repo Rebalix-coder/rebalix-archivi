@@ -353,3 +353,23 @@
 2026-12-10 08:30  liste invariate rispetto al giro precedente — indice fermo, nessun deploy
 2026-12-10 08:30  [heartbeat] inviato (200)
 2026-12-10 08:30  === giro completato (invariato) ===
+2026-12-17 08:33  === giro 2026-12 avviato (dry=False) ===
+2026-12-17 08:33  [fineco] ok: 481 ISIN
+2026-12-17 08:33  [moneyfarm] ok: 875 ISIN
+2026-12-17 08:33  [bgsaxo] ok: 255 ISIN
+2026-12-17 08:33  !! [directa] HTTP Error 410: Gone — TENGO il dato del giro precedente
+2026-12-17 08:33  !! [xtb] PDF Tabella OMI non trovato nella pagina documenti XTB — TENGO il dato del giro precedente
+2026-12-17 08:33  [diff] moneyfarm: +65 −0
+2026-12-17 08:33  indice rigenerato: 2472 ISIN, 2126 nomi; counts {'fineco': 481, 'directa': 859, 'bgsaxo': 255, 'moneyfarm': 875}
+2026-12-17 08:33  [deploy] commit dei dati rigenerati
+2026-12-17 08:33  [deploy] ── 0a · una sola esecuzione alla volta (lock) ──
+2026-12-17 08:33  [deploy] ok: lock /tmp/rebalix-deploy-prod.lock (pid 1274497)
+2026-12-17 08:33  [deploy] 
+2026-12-17 08:33  [deploy] ── 0 · prova negativa: un fallimento in pipe deve bloccare la catena ──
+2026-12-17 08:33  [deploy] ok: un comando fallito in pipe ferma la catena
+2026-12-17 08:33  [deploy] 
+2026-12-17 08:33  [deploy] ── 0b · consenso alla pubblicazione AUTOMATICA del sito ──
+2026-12-17 08:33  [deploy] FERMO (70): pubblicazione AUTOMATICA del sito NON consentita — in scripts/rilasci-automatici.conf le righe «pubblicazione_sito» sono 1 e non c'è l'unica riga esatta «pubblicazione_sito=aperta». Nessun build e nessun deploy; i dati già committati restano su main. Si apre con un commit che scrive quella riga.
+2026-12-17 08:33  !! [deploy] CANCELLO deploy-prod.sh: exit 70 (7517fc30) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2026-12-17 08:33  [heartbeat] inviato (200)
+2026-12-17 08:33  === giro completato (3 errori) ===

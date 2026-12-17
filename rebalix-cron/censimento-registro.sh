@@ -20,14 +20,14 @@ if node scripts/ingest-etf-registry.mjs --commit >> "$LOG" 2>&1; then OK=true; E
 # lasciato 16 classi Dist con TD sbagliata in scheda fino al ricalcolo del 9/9 — con la
 # TD anche il 17 la finestra si dimezza. PRIMA del motore (che legge td_1y). Non blocca.
 TD=false
-if timeout 1h node scripts/enrich-tracking-difference.mjs --commit >> "$LOG" 2>&1; then TD=true; log "tracking-difference OK"; else log "!! tracking-difference FALLITA (non blocca)"; fi
+log "tracking-difference SALTATA per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciata"  # RBL-062: riga provvisoria, l'originale sta nella copia di riserva accanto a questo file
 MT=false
-if [ "$OK" = true ] && timeout 2h node scripts/build-motore-dataset.mjs --commit >> "$LOG" 2>&1; then MT=true; log "motore ricostruito OK"; else ERR=$((ERR+1)); log "!! motore NON ricostruito (registro e motore possono divergere)"; fi
+log "motore SALTATO per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciato e non contato come errore; registro e motore possono divergere"  # RBL-062: riga provvisoria, l'originale sta nella copia di riserva accanto a questo file
 # factsheet freschi degli obbligazionari (solo hash cambiati) + metriche dichiarate
 # (duration/rating/scadenze). Non bloccano il battito del censimento: moduli propri.
 FS=false; BM=false; DS=false
 if timeout 3h node scripts/archive-etf-documents.mjs --commit --solo-factsheet --solo-obbligazionari >> "$LOG" 2>&1; then FS=true; log "factsheet obbligazionari OK"; else log "!! archivio factsheet obbligazionari FALLITO (non blocca)"; fi
-if timeout 1h node scripts/enrich-bond-metrics.mjs --commit >> "$LOG" 2>&1; then BM=true; log "bond-metrics OK"; else log "!! bond-metrics FALLITO (non blocca)"; fi
+log "bond-metrics SALTATO per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciato"  # RBL-062: riga provvisoria, l'originale sta nella copia di riserva accanto a questo file
 # Serie storica della duration DICHIARATA (7 ott 2026, richiesta Linus): etf_registry.duration_mod
 # viene sovrascritta a ogni giro — qui la si fotografa in etf_duration_storico (append,
 # ON CONFLICT DO NOTHING: rilanci nello stesso giorno innocui). Disegno: docs/duration-storico.md

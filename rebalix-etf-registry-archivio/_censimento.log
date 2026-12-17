@@ -1017,3 +1017,188 @@ rispetto all'ultima fotografia (per as_of dell'emittente): nuove 2 · invariate 
 scritte 2 righe nuove (1082 già presenti per 2026-10-17)
 [2026-10-17 13:58] duration-storico OK
 {"ok":true,"name":"etf-registry-censimento","recorded_at":"2026-10-17T11:58:59.352Z"}[2026-10-17 13:58] [heartbeat] inviato
+[2026-12-17 07:45] === censimento meta mese avviato ===
+ingest-etf-registry — COMMIT (scrive su DB)
+→ ishares…
+  ishares: 1448 righe, 1418 con benchmark  ✓
+→ vanguard…
+  vanguard: 148 righe, 81 con benchmark  ⚠ benchmark solo su 81/148 (attesi ≥ 55%)
+→ amundi…
+  amundi: 696 righe, 691 con benchmark  ✓
+→ xtrackers…
+  Xtrackers: sitemap con 380 prodotti su etf.deutsche-am.com
+  xtrackers: 380 righe, 358 con benchmark  ✓
+→ spdr…
+  spdr: 181 righe, 181 con benchmark  ✓
+→ ubs…
+  ⚠ UBS CH0105994401: colonna TER 0.97 vs flat fee 0.25 (scarto > 0,10 pp, controllo): decide il KID in fase di scrittura
+  ⚠ UBS CH0116014934: colonna TER 0.35 vs flat fee 0.17 (scarto > 0,10 pp, controllo): decide il KID in fase di scrittura
+  ⚠ UBS CH0124758522: colonna TER 0.79 vs flat fee 0.25 (scarto > 0,10 pp, controllo): decide il KID in fase di scrittura
+  ubs: 419 righe, 417 con benchmark  ✓
+→ jpm…
+  jpm: 103 righe, 97 con benchmark  ✓
+→ lgim…
+  lgim: 75 righe, 75 con benchmark  ✓
+→ 21shares…
+  21shares: 64 righe, 0 con benchmark  ✓
+→ avantis…
+  avantis: 6 righe, 6 con benchmark  ✓
+→ melanion…
+  melanion: 1 righe, 1 con benchmark  ✓
+→ invesco…
+  …invesco 50/302
+  …invesco 100/302
+  …invesco 150/302
+  …invesco 200/302
+  …invesco 250/302
+  …invesco 300/302
+  invesco: 302 righe, 301 con benchmark  ✓
+→ franklin…
+  ✗ franklin 40162/SINGLCLASS: ISIN assente
+  franklin: 47 righe, 47 con benchmark  ✓
+
+Totale: 3870 righe, 3673 con benchmark, 1960 indici distinti
+Snapshot righe: /tmp/etf-registry-dry/registry-rows.json
+
+⚠ PROBLEMI RILEVATI:
+  · vanguard: benchmark solo su 81/148 (attesi ≥ 55%)
+  aum_eur: 2081/2081 convertiti dai cambi BCE (GBP, USD, EUR, JPY, CHF, SEK, MXN, NZD, NOK, SGD, AUD, HKD)
+  ↳ UBS CH0105994401: colonna 0.97 / flat 0.25 / KID 1.04 → COLLISIONE: KID non coincide con nessuna delle due, resta la colonna (fonte primaria), non arbitrato
+  ↳ UBS CH0124758522: colonna 0.79 / flat 0.25 / KID 0.82 → COLLISIONE: KID non coincide con nessuna delle due, resta la colonna (fonte primaria), non arbitrato
+  DB: 3870 righe upsertate · guardia anti-cancellazione: conservati raw.bondMetricsSorella×61, raw.costo×3804, replication×1421, raw.sfdrFonte×3252, raw.tdNote×346, sfdr×709, raw.docNote×185, ter×441, distribution_policy×391, aum_eur×668, aum×667, aum_currency×667, aum_as_of×445, srri×373, domicile×376, inception_date×443, asset_class×935, raw.politicaFonte×26, benchmark_raw×66, raw.paginaEmittente×96, raw.nomeDaApi×4, raw.sfdrNote×1 (il feed diceva null, la tabella aveva un valore)
+  iShares: 10 ISIN marcati delisted_at=2026-12-17: GB00BN08Z100, IE0005QL4147, IE000G6CY1T7, IE000LZ7BZW8, IE00BJP26C72, LU0836514157, LU0836514587, LU0960941838, LU0960941911, LU2337603828
+  Franklin Templeton: 1 ISIN marcati delisted_at=2026-12-17: IE000CVOSY02
+  memoria: 3911 fotografie nuove per 2026-12 in etf_registry_history
+  archivio: snapshot 2026-12 in /home/rebalix/backups/rebalix-etf-registry-archivio/snapshots/2026-12
+
+✓ Ingest completato.
+[2026-12-17 08:07] censimento OK
+[2026-12-17 08:07] tracking-difference SALTATA per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciata
+[2026-12-17 08:07] motore SALTATO per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciato e non contato come errore; registro e motore possono divergere
+archive-etf-documents — COMMIT → /home/rebalix/backups/rebalix-docs-archivio
+documenti unici da controllare: 1845 (per 1467 fondi)
+  …25/1845 (nuovi 25 · invariati 0 · falliti 0)
+  …50/1845 (nuovi 50 · invariati 0 · falliti 0)
+  …75/1845 (nuovi 75 · invariati 0 · falliti 0)
+  …100/1845 (nuovi 100 · invariati 0 · falliti 0)
+  …125/1845 (nuovi 125 · invariati 0 · falliti 0)
+  …150/1845 (nuovi 148 · invariati 0 · falliti 2)
+  …175/1845 (nuovi 173 · invariati 0 · falliti 2)
+  …200/1845 (nuovi 198 · invariati 0 · falliti 2)
+  …225/1845 (nuovi 223 · invariati 0 · falliti 2)
+  …250/1845 (nuovi 248 · invariati 0 · falliti 2)
+  …275/1845 (nuovi 273 · invariati 0 · falliti 2)
+  …300/1845 (nuovi 298 · invariati 0 · falliti 2)
+  …325/1845 (nuovi 322 · invariati 1 · falliti 2)
+  …350/1845 (nuovi 344 · invariati 4 · falliti 2)
+  …375/1845 (nuovi 369 · invariati 4 · falliti 2)
+  …400/1845 (nuovi 394 · invariati 4 · falliti 2)
+  …425/1845 (nuovi 419 · invariati 4 · falliti 2)
+  …450/1845 (nuovi 444 · invariati 4 · falliti 2)
+  …475/1845 (nuovi 469 · invariati 4 · falliti 2)
+  …500/1845 (nuovi 494 · invariati 4 · falliti 2)
+  …525/1845 (nuovi 519 · invariati 4 · falliti 2)
+  …550/1845 (nuovi 544 · invariati 4 · falliti 2)
+  …575/1845 (nuovi 567 · invariati 6 · falliti 2)
+  …600/1845 (nuovi 592 · invariati 6 · falliti 2)
+  …625/1845 (nuovi 616 · invariati 6 · falliti 3)
+  …650/1845 (nuovi 641 · invariati 6 · falliti 3)
+  …675/1845 (nuovi 662 · invariati 6 · falliti 7)
+  …700/1845 (nuovi 687 · invariati 6 · falliti 7)
+  …725/1845 (nuovi 712 · invariati 6 · falliti 7)
+  …750/1845 (nuovi 733 · invariati 6 · falliti 11)
+  …775/1845 (nuovi 756 · invariati 6 · falliti 13)
+  …800/1845 (nuovi 779 · invariati 6 · falliti 15)
+  …825/1845 (nuovi 804 · invariati 6 · falliti 15)
+  …850/1845 (nuovi 829 · invariati 6 · falliti 15)
+  …875/1845 (nuovi 854 · invariati 6 · falliti 15)
+  …900/1845 (nuovi 879 · invariati 6 · falliti 15)
+  …925/1845 (nuovi 904 · invariati 6 · falliti 15)
+  …950/1845 (nuovi 929 · invariati 6 · falliti 15)
+  …975/1845 (nuovi 954 · invariati 6 · falliti 15)
+  …1000/1845 (nuovi 979 · invariati 6 · falliti 15)
+  …1025/1845 (nuovi 1004 · invariati 6 · falliti 15)
+  …1050/1845 (nuovi 1029 · invariati 6 · falliti 15)
+  …1075/1845 (nuovi 1054 · invariati 6 · falliti 15)
+  …1100/1845 (nuovi 1079 · invariati 6 · falliti 15)
+  …1125/1845 (nuovi 1104 · invariati 6 · falliti 15)
+  …1150/1845 (nuovi 1129 · invariati 6 · falliti 15)
+  …1175/1845 (nuovi 1152 · invariati 6 · falliti 17)
+  …1200/1845 (nuovi 1177 · invariati 6 · falliti 17)
+  …1225/1845 (nuovi 1202 · invariati 6 · falliti 17)
+  …1250/1845 (nuovi 1227 · invariati 6 · falliti 17)
+  …1275/1845 (nuovi 1252 · invariati 6 · falliti 17)
+  …1300/1845 (nuovi 1277 · invariati 6 · falliti 17)
+  …1325/1845 (nuovi 1302 · invariati 6 · falliti 17)
+  …1350/1845 (nuovi 1327 · invariati 6 · falliti 17)
+  …1375/1845 (nuovi 1352 · invariati 6 · falliti 17)
+  …1400/1845 (nuovi 1373 · invariati 10 · falliti 17)
+  …1425/1845 (nuovi 1398 · invariati 10 · falliti 17)
+  …1450/1845 (nuovi 1423 · invariati 10 · falliti 17)
+  …1475/1845 (nuovi 1446 · invariati 12 · falliti 17)
+  …1500/1845 (nuovi 1471 · invariati 12 · falliti 17)
+  …1525/1845 (nuovi 1496 · invariati 12 · falliti 17)
+  …1550/1845 (nuovi 1520 · invariati 13 · falliti 17)
+  …1575/1845 (nuovi 1543 · invariati 15 · falliti 17)
+  …1600/1845 (nuovi 1568 · invariati 15 · falliti 17)
+  …1625/1845 (nuovi 1591 · invariati 17 · falliti 17)
+  …1650/1845 (nuovi 1616 · invariati 17 · falliti 17)
+  …1675/1845 (nuovi 1641 · invariati 17 · falliti 17)
+  …1700/1845 (nuovi 1665 · invariati 18 · falliti 17)
+  …1725/1845 (nuovi 1690 · invariati 18 · falliti 17)
+  …1750/1845 (nuovi 1715 · invariati 18 · falliti 17)
+  …1775/1845 (nuovi 1736 · invariati 22 · falliti 17)
+  …1800/1845 (nuovi 1757 · invariati 26 · falliti 17)
+  …1825/1845 (nuovi 1782 · invariati 26 · falliti 17)
+nuove versioni archiviate: 1802 (615 MB) | invariati: 26 | falliti: 17
+  ✗ 8× www.blackrock.com · non raggiungibile
+  ✗ 7× www.ishares.com · non-PDF
+  ✗ 1× www.invesco.com · non-PDF
+  ✗ 1× www.blackrock.com · non-PDF
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/onsw-ishares-overnight-rate-swap-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/onsw-ishares-overnight-rate-swap-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non-PDF  https://www.invesco.com/content/dam/invesco/it/it/product-documents/etf/share-class/factsheet/IE000YPOHA39_factsheet_it-it.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/ibci-ishares-inflation-linked-govt-bond-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/ibci-ishares-inflation-linked-govt-bond-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/ibgx-ishares-govt-bond-3-5yr-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/ibgx-ishares-govt-bond-3-5yr-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/iegy-ishares-govt-bond-5-7yr-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.blackrock.com/uk/literature/fact-sheet/iegy-ishares-govt-bond-5-7yr-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/iegz-ishares-govt-bond-10-15yr-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/iegz-ishares-govt-bond-10-15yr-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/ircp-ishares-corp-bond-interest-rate-hedged-esg-sri-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/ircp-ishares-corp-bond-interest-rate-hedged-esg-sri-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/is3b-ishares-corp-bond-financials-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/is3b-ishares-corp-bond-financials-ucits-etf-fund-fact-sheet-en-gb.pdf
+    non raggiungibile  https://www.blackrock.com/it/investitori-privati/literature/fact-sheet/iebb-ishares-corp-bond-bbb-bb-ucits-etf-fund-fact-sheet-it-it.pdf
+    non-PDF  https://www.ishares.com/gls-download/literature/fact-sheet/iebb-ishares-corp-bond-bbb-bb-ucits-etf-fund-fact-sheet-en-gb.pdf
+[2026-12-17 08:33] factsheet obbligazionari OK
+[2026-12-17 08:33] bond-metrics SALTATO per decisione di Linus (RBL-062, solo censimento del 17/12/2026): non lanciato
+snapshot-etf-duration — fotografia 2026-12-17 (COMMIT) · writer append-only
+registro: 1359 righe con duration → fotografia: 1081 righe · escluse: nonEtf 245 · senzaFonte 12 · senzaAsOf 21
+per emittente: iShares 428 · Amundi 164 · Invesco 124 · Xtrackers 117 · UBS 93 · SPDR 64 · Vanguard 33 · JPMorgan 31 · LGIM 17 · Franklin Templeton 10
+fotografie precedenti: 1084 fondi con almeno una riga
+rispetto all'ultima fotografia (per as_of dell'emittente): nuove 6 · invariate 409 · as_of avanzato 609 · RIVISTE (stesso as_of, valore diverso) 0 · letture NON confrontabili: cambio tipo 0, cambio provenienza 57
+  cambio provenienza LU0721552544: factsheet → pagina (non confrontato)
+  cambio provenienza LU0721552973: factsheet → pagina (non confrontato)
+  cambio provenienza LU0879397742: factsheet → pagina (non confrontato)
+  cambio provenienza LU0879399441: factsheet → pagina (non confrontato)
+  cambio provenienza LU0950676469: factsheet → pagina (non confrontato)
+  cambio provenienza LU0969639128: factsheet → pagina (non confrontato)
+  cambio provenienza LU0969639474: factsheet → pagina (non confrontato)
+  cambio provenienza LU1048314196: factsheet → pagina (non confrontato)
+  cambio provenienza LU1048314949: factsheet → pagina (non confrontato)
+  cambio provenienza LU1048315243: factsheet → pagina (non confrontato)
+  cambio provenienza LU1048316647: factsheet → pagina (non confrontato)
+  cambio provenienza LU1048317025: factsheet → pagina (non confrontato)
+  cambio provenienza LU1215461085: factsheet → pagina (non confrontato)
+  cambio provenienza LU1215461168: factsheet → pagina (non confrontato)
+  cambio provenienza LU1215461325: factsheet → pagina (non confrontato)
+  cambio provenienza LU1324510525: factsheet → pagina (non confrontato)
+  cambio provenienza LU1324516050: factsheet → pagina (non confrontato)
+  cambio provenienza LU1324516308: factsheet → pagina (non confrontato)
+  cambio provenienza LU1459799943: factsheet → pagina (non confrontato)
+  cambio provenienza LU1459800030: factsheet → pagina (non confrontato)
+scritte 1081 righe nuove (0 già presenti per 2026-12-17)
+[2026-12-17 08:33] duration-storico OK
+{"ok":true,"name":"etf-registry-censimento","recorded_at":"2026-12-17T07:33:28.723Z"}[2026-12-17 08:33] [heartbeat] inviato
