@@ -1,0 +1,280 @@
+=== bond-lifecycle 2026-12-27T07:30:25+01:00 ===
+--- [bulk-corporate] 07:30:25
+== COMMIT: scriverò su bond_registry ==
+FULINS_D: 4 parti
+  parse FULINS_D_20261226_04of04.zip
+  parse FULINS_D_20261226_03of04.zip
+  parse FULINS_D_20261226_02of04.zip
+  parse FULINS_D_20261226_01of04.zip
+obbligazioni (DB, majors): 77,714
+emittenti da arricchire (GLEIF): 9,383
+  GLEIF 150/9383
+  GLEIF 3150/9383
+  GLEIF 6150/9383
+  GLEIF 9150/9383
+per tipo: { supranational: 400, corporate: 70268, agency: 2668, sovereign: 2659 }
+CFI «X» → AUTO-FIXED: {
+  candidati: 9032,
+  riclassificato: 1441,
+  fltg: 84,
+  conflitto: 0,
+  'senza-fxd': 7496,
+  'inflazione-dal-nome': 11
+}
+da scrivere: 72,937 · saltati (sovrani + 19 sovranazionali curati): 3,058
+ESCLUSI perché già cessati ovunque (richiamati/delistati): 0
+QUARANTENA: 1,719 ISIN non scritti (verifica fallita)
+  ⚠️ XS3498906232 cedola nel nome (1) ≠ campo (4.67) | INTERNATIONAL B/1EMTN 20310909
+  ⚠️ FR001400IZD3 cedola nel nome (4.8) ≠ campo (0) | NATIXIS STRUCTU/4.8 Bd 20280707
+  ⚠️ FR001400J3E0 cedola nel nome (1.575) ≠ campo (0) | NATIXIS STRUCTU/1.575 Bd 20330824
+  ⚠️ FR001400J6Z8 cedola nel nome (1.8125) ≠ campo (0) | NATIXIS STRUCTU/1.8125 Bd 20330817
+  ⚠️ FR001400UU61 cedola nel nome (6) ≠ campo (0.06) | NATIXIS STRUCTU/6.0 BD 20370430
+  ⚠️ FR001400X5P3 cedola nel nome (2.05) ≠ campo (0) | NATIXIS STRUCTU/2.05 Bd 20350314
+  ⚠️ FR001400X7G8 cedola nel nome (3.6) ≠ campo (0) | NATIXIS STRUCTU/3.6 Bd 20300212
+  ⚠️ FR001400XMW0 cedola nel nome (0.9334) ≠ campo (0) | Natixis Structu/0.9334 Bd 20350329
+  ⚠️ FR001400XNZ1 cedola nel nome (2.125) ≠ campo (0) | Natixis Structu/2.125 Bd 20350411
+  ⚠️ FR001400XR89 cedola nel nome (3.0625) ≠ campo (0) | Natixis Structu/3.0625 Bd 20350418
+  ⚠️ FR001400XTW5 cedola nel nome (3.125) ≠ campo (0) | Natixis Structu/3.125 Bd 20350613
+  ⚠️ FR001400XZH3 cedola nel nome (7.08) ≠ campo (0) | Natixis Structu/7.08 Bd 20290313
+  ⚠️ FR001400YL19 cedola nel nome (6) ≠ campo (0) | NATIXIS STRUCTU/6.0 BD 20351015
+  ⚠️ FR001400YUM2 cedola nel nome (7.05) ≠ campo (0) | Natixis Structu/7.05 Bd 20290416
+  ⚠️ FR001400YX64 cedola nel nome (1.85) ≠ campo (0) | Natixis Structu/1.85 Bd 20350709
+  … e altri 1704 in bond-corporate-quarantine.json
+  upsert 0/72937
+  upsert 5000/72937
+  upsert 10000/72937
+  upsert 15000/72937
+  upsert 20000/72937
+  upsert 25000/72937
+  upsert 30000/72937
+  upsert 35000/72937
+  upsert 40000/72937
+  upsert 45000/72937
+  upsert 50000/72937
+  upsert 55000/72937
+  upsert 60000/72937
+  upsert 65000/72937
+  upsert 70000/72937
+COMMIT ok: 72,937 righe upsertate.
+quarantena aggiornata: 1,719 in quarantena, risanamento su 72,937 vivi.
+npm notice
+npm notice New major version of npm available! 10.9.8 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+--- [bulk-corporate] OK
+--- [sovrani] 07:32:09
+AT  ERRORE: TypeError: terminated
+BE  ERRORE: TypeError: terminated
+BG  ERRORE: TypeError: terminated
+HR  ERRORE: TypeError: terminated
+CY  ERRORE: TypeError: terminated
+CZ  ERRORE: TypeError: terminated
+DK  ERRORE: TypeError: terminated
+EE  listing=122  isin=17  VIVI=5  scartati=1  cessati-esclusi=0  (8s)
+FI  ERRORE: TypeError: terminated
+FR  ERRORE: TypeError: terminated
+DE  ERRORE: TypeError: terminated
+GR  ERRORE: Error: FIRDS 503
+HU  ERRORE: TypeError: terminated
+IE  ERRORE: TypeError: terminated
+IT  ERRORE: TypeError: terminated
+LV  ERRORE: TypeError: terminated
+LT  ERRORE: TypeError: terminated
+LU  ERRORE: TypeError: terminated
+MT  listing=1624  isin=1093  VIVI=145  scartati=2  cessati-esclusi=33  (13s)
+NL  ERRORE: TypeError: terminated
+PL  ERRORE: TypeError: terminated
+PT  ERRORE: TypeError: terminated
+RO  listing=4461  isin=567  VIVI=326  scartati=3  cessati-esclusi=2  (51s)
+SK  listing=1318  isin=65  VIVI=37  scartati=0  cessati-esclusi=0  (18s)
+SI  ERRORE: TypeError: terminated
+ES  ERRORE: TypeError: terminated
+SE  listing=1501  isin=218  VIVI=30  scartati=0  cessati-esclusi=3  (24s)
+IS  listing=202  isin=101  VIVI=26  scartati=0  cessati-esclusi=0  (8s)
+NO  listing=566  isin=44  VIVI=17  scartati=0  cessati-esclusi=0  (19s)
+GB  listing=8099  isin=803  VIVI=137  scartati=1  cessati-esclusi=91  (88s)
+CH  listing=1071  isin=400  VIVI=39  scartati=0  cessati-esclusi=42  (26s)
+
+Totale vivi inseriti: 762
+
+══ REPORT QUARANTENA (7 titoli NON scritti — verifica fallita) ══
+  XS2532370231  [Rahandusministeerium (Estonia MoF)]  REPUBLIC OF EST/2.95EUR NT 20320914
+    → cedola nel nome (2.95) ≠ campo (4)
+  MT0000013558  [Republic of Malta]  GOVMALTA/3.8 20420826 GOV GTD6
+    → cedola nel nome (3.8) ≠ campo (3.4)
+  MT0000013988  [Republic of Malta]  GOVMALTA/2.80 DBT 20300227 GOVT GTD
+    → cedola nel nome (2.8) ≠ campo (0)
+  XS2364200357  [Ministerul Finanțelor (Romania)]  ROMANIA/1EMTN 20420313
+    → cedola nel nome (1) ≠ campo (2.875)
+  ROZBOC49U096  [Ministerul Finanțelor (Romania)]  MF/5.96 BD 20281030 GOVT GTD
+    → cedola nel nome (5.96) ≠ campo (8.75)
+  XS2364199674  [Ministerul Finanțelor (Romania)]  ROMANIA/1EMTN 20300715
+    → cedola nel nome (1) ≠ campo (1.75)
+  GB00BSQNRD01  [His Majesty's Treasury]  HIS MAJE/4 LN STK 20300307 GOVT GTD
+    → cedola nel nome (4) ≠ campo (4.375)
+--- [sovrani] OK
+--- [sovranazionali] 07:45:53
+European Investment Bank (EIB)  listing=14598  isin=1731  VIVI=370  scartati=4  cessati-esclusi=249  (209s)
+European Union (NextGenerationEU / SURE)  listing=4519  isin=190  VIVI=95  scartati=0  cessati-esclusi=1  (68s)
+World Bank — IBRD  listing=10837  isin=3169  VIVI=694  scartati=10  cessati-esclusi=913  (198s)
+European Stability Mechanism (ESM)  listing=4468  isin=300  VIVI=30  scartati=0  cessati-esclusi=2  (23s)
+European Financial Stability Facility (EFSF)  listing=3049  isin=103  VIVI=45  scartati=0  cessati-esclusi=8  (23s)
+European Bank for Reconstruction and Development (EBRD)  ERRORE: TypeError: terminated
+Asian Development Bank (ADB)  listing=5271  isin=1178  VIVI=410  scartati=9  cessati-esclusi=114  (52s)
+Asian Infrastructure Investment Bank (AIIB)  listing=977  isin=173  VIVI=82  scartati=2  cessati-esclusi=1  (4s)
+African Development Bank (AfDB)  listing=2295  isin=669  VIVI=151  scartati=4  cessati-esclusi=123  (12s)
+Inter-American Development Bank (IADB)  listing=3286  isin=530  VIVI=128  scartati=0  cessati-esclusi=94  (40s)
+International Finance Corporation (IFC)  listing=4410  isin=1408  VIVI=247  scartati=2  cessati-esclusi=324  (32s)
+CAF — Development Bank of Latin America  ERRORE: TypeError: terminated
+Council of Europe Development Bank (CEB)  listing=1869  isin=299  VIVI=56  scartati=1  cessati-esclusi=12  (28s)
+Nordic Investment Bank (NIB)  listing=2375  isin=706  VIVI=203  scartati=15  cessati-esclusi=185  (28s)
+West African Development Bank (BOAD)  listing=136  isin=12  VIVI=10  scartati=0  cessati-esclusi=0  (4s)
+Caribbean Development Bank (CDB)  listing=32  isin=5  VIVI=4  scartati=0  cessati-esclusi=0  (1s)
+International Development Association (IDA)  listing=763  isin=104  VIVI=49  scartati=1  cessati-esclusi=1  (17s)
+EUROFIMA  listing=1116  isin=393  VIVI=25  scartati=1  cessati-esclusi=10  (19s)
+Central American Bank for Economic Integration (CABEI)  listing=373  isin=106  VIVI=42  scartati=4  cessati-esclusi=10  (1s)
+North American Development Bank (NADB)  listing=82  isin=12  VIVI=6  scartati=0  cessati-esclusi=1  (2s)
+OPEC Fund for International Development  listing=53  isin=15  VIVI=11  scartati=0  cessati-esclusi=0  (0s)
+
+Totale vivi inseriti: 2658
+
+══ REPORT QUARANTENA (53 titoli NON scritti — verifica fallita) ══
+  EU000A4EDR50  [European Investment Bank (EIB)]  EUROPEAN INV.BK/11.7 DWM 20310929
+    → cedola nel nome (11.7) ≠ campo (11)
+  US298785JA59  [European Investment Bank (EIB)]  EURO INVT BK/1.375 NT 20291009 SR
+    → cedola nel nome (1.375) ≠ campo (1.625)
+  XS0755873253  [European Investment Bank (EIB)]  EUROP.INVEST.BK/3.5 MTN 20270415
+    → cedola nel nome (3.5) ≠ campo (3.625)
+  EU000A3L6Q18  [European Investment Bank (EIB)]  EUROPEAN INV.BK/4 MTN 20300729 MTP
+    → cedola nel nome (4) ≠ campo (4.125)
+  XS2197910388  [World Bank — IBRD]  INTERNATIONAL B/1EMTN 20410701
+    → cedola nel nome (1) ≠ campo (0.13)
+  XS3486811766  [World Bank — IBRD]  INTERNATIONAL B/3.43EMTN 20360902 R
+    → cedola nel nome (3.43) ≠ campo (3.45)
+  XS3487947957  [World Bank — IBRD]  INTERNATIONAL B/1EMTN 20261116 REST
+    → cedola nel nome (1) ≠ campo (4.75)
+  XS3498906232  [World Bank — IBRD]  INTERNATIONAL B/1EMTN 20310909
+    → cedola nel nome (1) ≠ campo (4.67)
+  XS3025200117  [World Bank — IBRD]  INTERNATIONAL B/2.5EMTN 20350314
+    → cedola nel nome (2.5) ≠ campo (2.58)
+  XS3025443287  [World Bank — IBRD]  IBRD-WORLD BANK/3.2 MTN 20350314
+    → cedola nel nome (3.2) ≠ campo (3.29)
+  XS3030340569  [World Bank — IBRD]  INTERNATIONAL B/2.87EMTN 20350328 R
+    → cedola nel nome (2.87) ≠ campo (0)
+  XS2915535673  [World Bank — IBRD]  INTERNATIONAL B/2.75EMTN 20291014
+    → cedola nel nome (2.75) ≠ campo (2.2)
+  XS2967091153  [World Bank — IBRD]  INTERNATIONAL B/5.49EMTN 20541224
+    → cedola nel nome (5.49) ≠ campo (0)
+  XS2917468022  [World Bank — IBRD]  INTERNATIONAL B/4.45EMTN 20341010
+    → cedola nel nome (4.45) ≠ campo (0)
+  US045167GH09  [Asian Development Bank (ADB)]  ASIAN DEV BK/3.75 NT 20290828 UN
+    → cedola nel nome (3.75) ≠ campo (3.625)
+  US045167FF51  [Asian Development Bank (ADB)]  ASIAN DEV BK/1.375 NT 20280609 S
+    → cedola nel nome (1.375) ≠ campo (1.25)
+  US045167GM93  [Asian Development Bank (ADB)]  ASIAN DEV BK/3.875 NT 20300828 UNSE
+    → cedola nel nome (3.875) ≠ campo (3.75)
+  XS3032819594  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/5EMTN 20350402
+    → cedola nel nome (5) ≠ campo (5.055)
+  XS2984144142  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/5.71EMTN 20450213
+    → nome datato (2045-02-13) ma scadenza in campo sentinella (9999-12-31): possibile default/ristrutturazione
+  XS3479252259  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/1EMTN 20310821
+    → cedola nel nome (1) ≠ campo (7)
+  XS3368998269  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/2.66EMTN 20290514
+    → cedola nel nome (2.66) ≠ campo (2.6)
+  XS3169062737  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/1EMTN 20350910
+    → cedola nel nome (1) ≠ campo (4.54)
+  XS3299438286  [Asian Development Bank (ADB)]  ASIAN DEVELOPME/5.2EMTN 20360303
+    → cedola nel nome (5.2) ≠ campo (0)
+  XS2435594135  [Asian Infrastructure Investment Bank (AIIB)]  ASIAN INFRASTRU/1EMTN 20270125
+    → cedola nel nome (1) ≠ campo (5.75)
+  US04522KAU07  [Asian Infrastructure Investment Bank (AIIB)]  ASIAN INFRASTRU/4.375 NT 20290910 S
+    → cedola nel nome (4.375) ≠ campo (4.5)
+  XS2441555880  [African Development Bank (AfDB)]  AFRICAN DEVELOP/1EMTN 20270210
+    → cedola nel nome (1) ≠ campo (0.823)
+  XS3303729233  [African Development Bank (AfDB)]  AFRICAN DEVELOP/6.25EMTN 20290226
+    → cedola nel nome (6.25) ≠ campo (6.205)
+  HK0001376182  [African Development Bank (AfDB)]  AFRICAN DEV BK/2.6 NT 20311106
+    → cedola nel nome (2.6) ≠ campo (4.143)
+  XS3083213390  [African Development Bank (AfDB)]  AFRICAN DEVELOP/3.03EMTN 20270602
+    → cedola nel nome (3.03) ≠ campo (2.9)
+  XS3594009857  [International Finance Corporation (IFC)]  INTERNATIONAL F/1EMTN 20271214
+    → cedola nel nome (1) ≠ campo (6)
+  XS3219324012  [International Finance Corporation (IFC)]  INTERNATIONAL F/5.125EMTN 20451030
+    → cedola nel nome (5.125) ≠ campo (0)
+  XS3060302059  [Council of Europe Development Bank (CEB)]  CNCL.EU DEV.BK/1 MTN 20280504
+    → cedola nel nome (1) ≠ campo (1.62)
+  XS3391770743  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20330530
+    → cedola nel nome (1) ≠ campo (3.125)
+  XS3498879322  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/4.5EMTN 20330908
+    → cedola nel nome (4.5) ≠ campo (4.585)
+  XS2898821033  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20290911
+    → cedola nel nome (1) ≠ campo (2.375)
+  XS2753549703  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20310124
+    → cedola nel nome (1) ≠ campo (2.625)
+  XS2794633318  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20440328
+    → cedola nel nome (1) ≠ campo (3.75)
+  XS3278783108  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20310127
+    → cedola nel nome (1) ≠ campo (2.442)
+  XS2765569913  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/3.8EMTN 20350213
+    → cedola nel nome (3.8) ≠ campo (3.775)
+  XS2690013722  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20280922
+    → cedola nel nome (1) ≠ campo (3.5)
+  XS3025437552  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/3.2EMTN 20350314
+    → cedola nel nome (3.2) ≠ campo (3.23)
+  XS2901992045  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20310916
+    → cedola nel nome (1) ≠ campo (2.25)
+  XS3239903019  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/2.33EMTN 20301126
+    → cedola nel nome (2.33) ≠ campo (2.23)
+  XS2636325081  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20330613
+    → cedola nel nome (1) ≠ campo (3.03)
+  XS3435919934  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20350709
+    → cedola nel nome (1) ≠ campo (2.971)
+  XS2329761956  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/1EMTN 20410412
+    → cedola nel nome (1) ≠ campo (0.93)
+  XS2823935221  [Nordic Investment Bank (NIB)]  NORDIC INVESTME/3.8EMTN 20340529
+    → cedola nel nome (3.8) ≠ campo (0)
+  XS2986290117  [International Development Association (IDA)]  INTERNATIONAL D/1EMTN 20450127
+    → cedola nel nome (1) ≠ campo (3.875)
+  XS2264546917  [EUROFIMA]  EUROFIMA EUROPA/1EMTN 20281127
+    → cedola nel nome (1) ≠ campo (0.49)
+  XS3444936697  [Central American Bank for Economic Integration (CABEI)]  CNTRL.AMER(CABE/7.1 MTN 20290723
+    → cedola nel nome (7.1) ≠ campo (7.25)
+  XS3580975962  [Central American Bank for Economic Integration (CABEI)]  CNTRL.AMER(CABE/1 MTN 20301126
+    → cedola nel nome (1) ≠ campo (40.5)
+  XS2949283241  [Central American Bank for Economic Integration (CABEI)]  CNTRL.AMER(CABE/1 MTN 20281205
+    → cedola nel nome (1) ≠ campo (32.5)
+  XS2413626040  [Central American Bank for Economic Integration (CABEI)]  CNTRL.AMER(CABE/1 MTN 20311201
+    → cedola nel nome (1) ≠ campo (2.4)
+--- [sovranazionali] OK
+--- [marcatura] 07:59:34
+auto-guarigione: 0 titoli tornati vivi
+candidati alla marcatura 'termination': 67
+INTERRUTTORE: 67 candidati > 40 — FIRDS sospetto o arretrato anomalo. NESSUNA marcatura; serve un occhio umano (scripts/dry-run-delisting.ts per la lista).
+--- [marcatura] FALLITO (exit 2)
+--- [call-watch] 07:59:35
+allarmi date esatte (entro 90 gg): 0
+coda perpetui stimata (>5 anni, mai verificati): 850
+  · CH1402090877  partito 2001-11-15  Sofisa/VAR  SOFISA SA
+  · FR0010499111  partito 2007-07-13  SocTourEiffel/VAR  SOCIETE DE LA TOUR EIFFEL
+  · XS0942093401  partito 2013-06-25  UBS AG/ZERO CPN MTN  UBS AG
+  · BE3884021440  partito 2014-12-05  OBK/VAR BD PERP SUB  ONDERLING BEROEPSKREDIET
+  · AT000B112909  partito 2014-12-18  OBERBK/VAR SUB BD PERP 2014  Oberbank AG
+  · CH0004724545  partito 2015-01-30  NORDIC INVEST B/VAR BD PERP SR  Nordic Investment Bank (NIB)
+  · AT0000A10B73  partito 2015-04-10  TIH/5 SUB BD PERP 2014  TiH GmbH
+  · AT0000A1VNV3  partito 2017-06-28  BKS/VAR SUB BD PERP 2017  BKS Bank AG
+  · NO0010794373  partito 2017-07-07  KOMMUNALBANKEN/VAR BD PERP  KOMMUNALBANKEN AS
+  · US808513AR62  partito 2017-10-30  SCHWAB CHARLES/FXD FR SR SUB NT  THE CHARLES SCHWAB CORPORATION
+  · XS1294342792  partito 2018-01-03  OMV AG/5.25 BD PERP JR SUB SER-NC6  OMV AKTIENGESELLSCHAFT
+  · FR0000140063  partito 2018-01-19  BNP PARIBAS/DBT  BNP PARIBAS
+  · XS1752984440  partito 2018-01-22  AROUNDTOWN/2.125EUR NT PERP W/C  SU  Aroundtown SA
+  · XS1733231663  partito 2018-01-24  THOMAS CK FIN. /ZERO CPN BD REGS  THOMAS COOK FINANCE 2 PLC
+  · XS1691468026  partito 2018-01-24  NIBC BANK NV/VAREUR NT PERP W/C  SU  NIBC Bank N.V.
+sentinella emittente (A18): 2 voci
+  ⚠ CONFLITTO EMITTENTE APERTO USU6835WAA28 (dal 2026-11-08): FIRDS disse 549300AMCKY57OK2CO56 — resta da istruire
+  ⚠ CONFLITTO EMITTENTE APERTO CH1101561491 (dal 2026-11-08): FIRDS disse 5493000KUC3Z24U77V93 — resta da istruire
+email inviata
+--- [call-watch] OK
+{"ok":true,"name":"bond-lifecycle","recorded_at":"2026-12-27T06:59:36.777Z"}
+[heartbeat] inviato (ok=false, errori=1)
+=== fine 2026-12-27T07:59:36+01:00, errori=1 ===
