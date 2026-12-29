@@ -1628,4 +1628,11 @@
 2026-11-03 20:37  !! lotto-amundi-parte-05: anteprima NON approvabile (5 motivi; es. verificatore uscita 1)
 2026-11-03 20:37  !! lotto-avantis-parte-01: anteprima NON approvabile (5 motivi; es. verificatore uscita 1)
 2026-11-03 20:37    |lotto-franklin-templeton-parte-01| anteprima verificata (2 voci): pronto per il COMMIT con GO
-2026-11-03 20:37  !! lotto-invesco-parte-01: prova fallita (uscita 1): ['lotto-documenti-mirato — PROVA · 211 associazioni · archivio /home/rebalix/backups/rebalix-docs-archivio · scarico in /
+2026-11-03 20:37  !! lotto-invesco-parte-01: prova fallita (uscita 1): ['lotto-documenti-mirato — PROVA · 211 associazioni · archivio /home/rebalix/backups/rebalix-docs-archivio · scarico in /2026-12-28 21:01  lancio: /usr/local/bin/node scripts/ingest-etf-registry.mjs --commit
+2026-12-28 21:01    | ✗ ingest-etf-registry: scrittura NON consentita — --commit su «Mac.station», non sulla VPS: le scritture in produzione partono solo dalla VPS sotto semaforo (o REBALIX_CONSENTI_SCRITTURA=1 per un lancio autorizzato)
+2026-12-28 21:01  esito: exit=78, emittenti ok=0/0
+2026-12-28 21:01    |etc| ✗ ingest-etc: scrittura NON consentita — --commit su «Mac.station», non sulla VPS: le scritture in produzione partono solo dalla VPS sotto semaforo (o REBALIX_CONSENTI_SCRITTURA=1 per un lancio autorizzato)
+2026-12-28 21:01    |classif|   orfano → regione: Invesco IE00068R3DX9 «Invesco Japan Enhanced Equity UCITS ETF Acc»
+2026-12-28 21:01    |classif|   orfano → regione: Franklin Templeton IE000ZOKLHY7 «Solactive Sustainable Food Index-NR»
+2026-12-28 21:01    |classif| ATTESA regione azionaria: 99.8% (1751/1755)
+2026-12-28 21:01    |classif| ✓ attese rispettate
