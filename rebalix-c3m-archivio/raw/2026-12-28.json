@@ -1,16 +1,17 @@
 {
  "productId": "FR0010754200",
  "characteristics": {
-  "NAV": 128.0883,
-  "NAV_DATE_DISPLAYED": 1798070400000,
-  "AUM": 987646996.4259001,
-  "AUM_IN_EURO": 987646996.4259001,
-  "FUND_AUM": 987647133.61,
-  "FUND_AUM_IN_EURO": 987647133.61,
+  "NAV": 128.1181,
+  "NAV_DATE_DISPLAYED": 1798502400000,
+  "AUM": 991079726.9813,
+  "AUM_IN_EURO": 991079726.9813,
+  "FUND_AUM": 991079573.25,
+  "FUND_AUM_IN_EURO": 991079573.25,
   "TER": 0.14,
   "TOTAL_EXPENSE_RATIO": 0.14,
   "SRRI": 1,
-  "FUND_BREAKDOWNS_AS_OF_DATE": "2026-12-23",
+  "POSITION_AS_OF_DATE": "2026-12-28",
+  "FUND_BREAKDOWNS_AS_OF_DATE": "2026-12-28",
   "BENCHMARK_NAME": "FTSE Eurozone Government Bill 0-6 Month Capped Index",
   "BENCHMARK_TICKER": "EMTT6CC",
   "BENCHMARK_NUMBER_OF_COMPONENTS": 54,
@@ -240,22 +241,22 @@
   {
    "period": "ONE_YEAR",
    "indicator": "shareAnnualizedPerformance",
-   "value": 0.02129186602870825
+   "value": 0.02150748699022831
   },
   {
    "period": "THREE_YEARS",
    "indicator": "shareAnnualizedPerformance",
-   "value": 0.02586083160095365
+   "value": 0.02578985322804117
   },
   {
    "period": "FIVE_YEARS",
    "indicator": "shareAnnualizedPerformance",
-   "value": 0.020177017673896014
+   "value": 0.02025829935310708
   },
   {
    "period": "TEN_YEARS",
    "indicator": "shareAnnualizedPerformance",
-   "value": 0.006568088739131062
+   "value": 0.00659950516677843
   },
   {
    "period": "SINCE_INCEPTION",
@@ -270,22 +271,22 @@
   {
    "period": "ONE_YEAR",
    "indicator": "benchmarkAnnualizedPerformance",
-   "value": 0.022436754837619866
+   "value": 0.022573824344871207
   },
   {
    "period": "THREE_YEARS",
    "indicator": "benchmarkAnnualizedPerformance",
-   "value": 0.02708834087108536
+   "value": 0.02698801847664134
   },
   {
    "period": "FIVE_YEARS",
    "indicator": "benchmarkAnnualizedPerformance",
-   "value": 0.021432349799188843
+   "value": 0.02147528480029104
   },
   {
    "period": "TEN_YEARS",
    "indicator": "benchmarkAnnualizedPerformance",
-   "value": 0.008092411395684396
+   "value": 0.008104972556044698
   },
   {
    "period": "SINCE_INCEPTION",
@@ -296,847 +297,832 @@
  "historics": [],
  "passportingCountries": null,
  "composition": {
-  "totalNumberOfInstruments": 56,
+  "totalNumberOfInstruments": 55,
   "compositionData": [
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 38127900.0,
+     "date": "2026-12-28",
+     "quantity": 38176900.0,
      "bbg": "YI9384433",
      "name": "FEDERAL REPUB TBIP % 17Feb27",
-     "weight": 0.03858225581350994,
+     "weight": 0.03850355254932829,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "DE000BU0E386",
      "countryOfRisk": "Germany"
     },
-    "weight": 0.03858225581350994
+    "weight": 0.03850355254932829
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 37005200.0,
+     "date": "2026-12-28",
+     "quantity": 37056199.99999999,
      "bbg": "DC7515943",
      "name": "FEDERAL REPUB TBIP % 13Jan27",
-     "weight": 0.037544699691000744,
+     "weight": 0.037473808139450795,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "DE000BU0E360",
      "countryOfRisk": "Germany"
     },
-    "weight": 0.037544699691000744
+    "weight": 0.037473808139450795
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 35892100.0,
+     "date": "2026-12-28",
+     "quantity": 35932100.0,
      "bbg": "DG5073300",
      "name": "FEDERAL REPUB TBIP % 17Mar27",
-     "weight": 0.03624104944339494,
+     "weight": 0.03616318390503137,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "DE000BU0E394",
      "countryOfRisk": "Germany"
     },
-    "weight": 0.03624104944339494
+    "weight": 0.03616318390503137
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 30286000.0,
+     "date": "2026-12-28",
+     "quantity": 30320000.000000004,
      "bbg": "DK2385534",
      "name": "FEDERAL REPUB TBIP % 12May27",
-     "weight": 0.030438630618173527,
+     "weight": 0.030370387916724428,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "DE000BU0E410",
      "countryOfRisk": "Germany"
     },
-    "weight": 0.030438630618173527
+    "weight": 0.030370387916724428
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 29153600.0,
+     "date": "2026-12-28",
+     "quantity": 29193600.000000004,
      "bbg": "DH9646836",
      "name": "FEDERAL REPUB TBIP % 14Apr27",
-     "weight": 0.02936861017285748,
+     "weight": 0.02931041903453508,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "DE000BU0E402",
      "countryOfRisk": "Germany"
     },
-    "weight": 0.02936861017285748
+    "weight": 0.02931041903453508
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 24351000.0,
-     "bbg": "DN6634741",
-     "name": "REPUBLIC OF I BOT % 29Jan27",
-     "weight": 0.024675319946829286,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "IT0005725236",
-     "countryOfRisk": "Italy"
-    },
-    "weight": 0.024675319946829286
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 24238400.0,
+     "date": "2026-12-28",
+     "quantity": 24911400.0,
      "bbg": "DH0962844",
      "name": "FRENCH REPUBL BTF % 24Mar27",
-     "weight": 0.024442446775586858,
+     "weight": 0.02504027274043115,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129437598",
      "countryOfRisk": "France"
     },
-    "weight": 0.024442446775586858
+    "weight": 0.02504027274043115
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 23623299.999999996,
+     "date": "2026-12-28",
+     "quantity": 24379000.0,
+     "bbg": "DN6634741",
+     "name": "REPUBLIC OF I BOT % 29Jan27",
+     "weight": 0.02462283321128028,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "IT0005725236",
+     "countryOfRisk": "Italy"
+    },
+    "weight": 0.02462283321128028
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 24274300.0,
      "bbg": "DI8991488",
      "name": "FRENCH REPUBL BTF % 21Apr27",
-     "weight": 0.02376549993926209,
+     "weight": 0.0243418442594884,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129570620",
      "countryOfRisk": "France"
     },
-    "weight": 0.02376549993926209
+    "weight": 0.0243418442594884
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 23093000.0,
+     "date": "2026-12-28",
+     "quantity": 23134000.0,
      "bbg": "DC8268088",
      "name": "REPUBLIC OF I BOT % 14Jan27",
-     "weight": 0.023427234121133657,
+     "weight": 0.02339171442441549,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "IT0005689887",
      "countryOfRisk": "Italy"
     },
-    "weight": 0.023427234121133657
+    "weight": 0.02339171442441549
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 22876000.000000004,
-     "bbg": "DG4012564",
-     "name": "REPUBLIC OF I BOT % 12Mar27",
-     "weight": 0.023101423979889155,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "IT0005699340",
-     "countryOfRisk": "Italy"
-    },
-    "weight": 0.023101423979889155
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 22511900.0,
+     "date": "2026-12-28",
+     "quantity": 23111900.0,
      "bbg": "YI3549247",
      "name": "FRENCH REPUBL BTF % 27Jan27",
-     "weight": 0.022808291197637293,
+     "weight": 0.02334007149209107,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129437572",
      "countryOfRisk": "France"
     },
-    "weight": 0.022808291197637293
+    "weight": 0.02334007149209107
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 22425000.0,
-     "bbg": "DL6920383",
-     "name": "FEDERAL REPUB TBIP % 16Jun27",
-     "weight": 0.02247124966186853,
+     "date": "2026-12-28",
+     "quantity": 22907999.999999996,
+     "bbg": "DG4012564",
+     "name": "REPUBLIC OF I BOT % 12Mar27",
+     "weight": 0.023061639559809336,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
-     "isin": "DE000BU0E428",
-     "countryOfRisk": "Germany"
+     "isin": "IT0005699340",
+     "countryOfRisk": "Italy"
     },
-    "weight": 0.02247124966186853
+    "weight": 0.023061639559809336
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 22187399.999999996,
+     "date": "2026-12-28",
+     "quantity": 22779400.0,
      "bbg": "DF7259149",
      "name": "FRENCH REPUBL BTF % 24Feb27",
-     "weight": 0.022431956414642112,
+     "weight": 0.02295470537278148,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129437580",
      "countryOfRisk": "France"
     },
-    "weight": 0.022431956414642112
+    "weight": 0.02295470537278148
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 21297999.999999996,
+     "date": "2026-12-28",
+     "quantity": 22454000.0,
+     "bbg": "DL6920383",
+     "name": "FEDERAL REPUB TBIP % 16Jun27",
+     "weight": 0.02242446771698675,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "DE000BU0E428",
+     "countryOfRisk": "Germany"
+    },
+    "weight": 0.02242446771698675
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 21327000.0,
      "bbg": "YI2783540",
      "name": "KINGDOM OF SP TBIP % 05Mar27",
-     "weight": 0.02152236820052479,
+     "weight": 0.021482063534438628,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "ES0L02703053",
      "countryOfRisk": "Spain"
     },
-    "weight": 0.02152236820052479
+    "weight": 0.021482063534438628
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20969000.0,
+     "date": "2026-12-28",
+     "quantity": 20995000.0,
      "bbg": "YI8731360",
      "name": "REPUBLIC OF I BOT % 12Feb27",
-     "weight": 0.02122565563608114,
+     "weight": 0.021182116952243677,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "IT0005695256",
      "countryOfRisk": "Italy"
     },
-    "weight": 0.02122565563608114
+    "weight": 0.021182116952243677
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20974000.000000004,
+     "date": "2026-12-28",
+     "quantity": 21000000.0,
      "bbg": "DK4513364",
      "name": "REPUBLIC OF I BOT % 14May27",
-     "weight": 0.02106522111865033,
+     "weight": 0.021026267497860955,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "IT0005709289",
      "countryOfRisk": "Italy"
     },
-    "weight": 0.02106522111865033
+    "weight": 0.021026267497860955
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20749000.0,
+     "date": "2026-12-28",
+     "quantity": 20775000.0,
      "bbg": "YI2778763",
      "name": "KINGDOM OF SP TBIP % 05Feb27",
-     "weight": 0.021013123061498693,
+     "weight": 0.020971274885365387,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "ES0L02702055",
      "countryOfRisk": "Spain"
     },
-    "weight": 0.021013123061498693
+    "weight": 0.020971274885365387
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20854000.0,
+     "date": "2026-12-28",
+     "quantity": 20878000.0,
      "bbg": "YI2783524",
      "name": "KINGDOM OF SP TBIP % 07May27",
-     "weight": 0.02096414301846372,
+     "weight": 0.020931726957397916,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "ES0L02705074",
      "countryOfRisk": "Spain"
     },
-    "weight": 0.02096414301846372
+    "weight": 0.020931726957397916
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20347000.0,
+     "date": "2026-12-28",
+     "quantity": 20909000.0,
      "bbg": "DK7998679",
      "name": "FRENCH REPUBL BTF % 20May27",
-     "weight": 0.020415246669233576,
+     "weight": 0.020911261619645512,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129570638",
      "countryOfRisk": "France"
     },
-    "weight": 0.020415246669233576
+    "weight": 0.020911261619645512
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 20213000.0,
-     "bbg": "YI2783532",
-     "name": "KINGDOM OF SP TBIP % 09Apr27",
-     "weight": 0.020369061915794774,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "ES0L02704093",
-     "countryOfRisk": "Spain"
-    },
-    "weight": 0.020369061915794774
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 19918700.0,
-     "bbg": "DC6628424",
-     "name": "FRENCH REPUBL BTF % 30Dec26",
-     "weight": 0.020230043408111565,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "FR0129287340",
-     "countryOfRisk": "France"
-    },
-    "weight": 0.020230043408111565
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 19714000.0,
-     "bbg": "YR0406268",
-     "name": "KINGDOM OF SP TBIP % 15Jan27",
-     "weight": 0.019998801620954628,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "ES0L02701156",
-     "countryOfRisk": "Spain"
-    },
-    "weight": 0.019998801620954628
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 19824000.0,
-     "bbg": "DT5514735",
-     "name": "FRENCH REPUBL BTF % 02Jun27",
-     "weight": 0.01986733115421013,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "FR0129886182",
-     "countryOfRisk": "France"
-    },
-    "weight": 0.01986733115421013
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 19270000.0,
-     "bbg": "YG0646008",
-     "name": "REPUBLIC OF I BOT % 31May27",
-     "weight": 0.019323255736843684,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "IT0005787038",
-     "countryOfRisk": "Italy"
-    },
-    "weight": 0.019323255736843684
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 19060000.0,
-     "bbg": "DL6060578",
-     "name": "REPUBLIC OF I BOT % 14Jun27",
-     "weight": 0.019092356681278202,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "IT0005716714",
-     "countryOfRisk": "Italy"
-    },
-    "weight": 0.019092356681278202
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 18758000.0,
+     "date": "2026-12-28",
+     "quantity": 20802000.0,
      "bbg": "DL8536609",
      "name": "FRENCH REPUBL BTF % 16Jun27",
-     "weight": 0.018773249294925517,
+     "weight": 0.020759418188140602,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129570646",
      "countryOfRisk": "France"
     },
-    "weight": 0.018773249294925517
+    "weight": 0.020759418188140602
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 18503000.0,
-     "bbg": "DI0348455",
-     "name": "REPUBLIC OF I BOT % 14Apr27",
-     "weight": 0.01863627090897968,
+     "date": "2026-12-28",
+     "quantity": 20383000.0,
+     "bbg": "DT5514735",
+     "name": "FRENCH REPUBL BTF % 02Jun27",
+     "weight": 0.020363323230338348,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
-     "isin": "IT0005704447",
-     "countryOfRisk": "Italy"
+     "isin": "FR0129886182",
+     "countryOfRisk": "France"
     },
-    "weight": 0.01863627090897968
+    "weight": 0.020363323230338348
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 18189900.0,
+     "date": "2026-12-28",
+     "quantity": 20233000.0,
+     "bbg": "YI2783532",
+     "name": "KINGDOM OF SP TBIP % 09Apr27",
+     "weight": 0.02032930316447566,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "ES0L02704093",
+     "countryOfRisk": "Spain"
+    },
+    "weight": 0.02032930316447566
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 19723000.0,
+     "bbg": "YR0406268",
+     "name": "KINGDOM OF SP TBIP % 15Jan27",
+     "weight": 0.019941875724547226,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "ES0L02701156",
+     "countryOfRisk": "Spain"
+    },
+    "weight": 0.019941875724547226
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 19293999.999999996,
+     "bbg": "YG0646008",
+     "name": "REPUBLIC OF I BOT % 31May27",
+     "weight": 0.01928756721866624,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "IT0005787038",
+     "countryOfRisk": "Italy"
+    },
+    "weight": 0.01928756721866624
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 19084000.0,
+     "bbg": "DL6060578",
+     "name": "REPUBLIC OF I BOT % 14Jun27",
+     "weight": 0.0190575328066894,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "IT0005716714",
+     "countryOfRisk": "Italy"
+    },
+    "weight": 0.0190575328066894
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 18693900.0,
      "bbg": "DM4757835",
      "name": "FRENCH REPUBL BTF % 13Jan27",
-     "weight": 0.018450904817328376,
+     "weight": 0.018900063247939147,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129570612",
      "countryOfRisk": "France"
     },
-    "weight": 0.018450904817328376
+    "weight": 0.018900063247939147
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17663399.999999996,
+     "date": "2026-12-28",
+     "quantity": 18523000.0,
+     "bbg": "DI0348455",
+     "name": "REPUBLIC OF I BOT % 14Apr27",
+     "weight": 0.01860083300819208,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "IT0005704447",
+     "countryOfRisk": "Italy"
+    },
+    "weight": 0.01860083300819208
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 18154400.0,
      "bbg": "DO8551412",
      "name": "FRENCH REPUBL BTF % 10Mar27",
-     "weight": 0.017833848309646353,
+     "weight": 0.018270198638659692,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129704153",
      "countryOfRisk": "France"
     },
-    "weight": 0.017833848309646353
+    "weight": 0.018270198638659692
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17492000.0,
+     "date": "2026-12-28",
+     "quantity": 17972000.0,
      "bbg": "DN6489849",
      "name": "FRENCH REPUBL BTF % 10Feb27",
-     "weight": 0.017702766827508563,
+     "weight": 0.018129060853576046,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129704146",
      "countryOfRisk": "France"
     },
-    "weight": 0.017702766827508563
+    "weight": 0.018129060853576046
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17296800.0,
+     "date": "2026-12-28",
+     "quantity": 17773800.0,
      "bbg": "DR2074638",
      "name": "FRENCH REPUBL BTF % 06Jan27",
-     "weight": 0.017554654989220795,
+     "weight": 0.017979679365223995,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129704138",
      "countryOfRisk": "France"
     },
-    "weight": 0.017554654989220795
+    "weight": 0.017979679365223995
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17435000.0,
-     "bbg": "YI2783557",
-     "name": "KINGDOM OF SP TBIP % 04Jun27",
-     "weight": 0.017485604104589283,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "ES0L02706049",
-     "countryOfRisk": "Spain"
-    },
-    "weight": 0.017485604104589283
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17322000.0,
+     "date": "2026-12-28",
+     "quantity": 17804000.0,
      "bbg": "DS1362271",
      "name": "FRENCH REPUBL BTF % 05May27",
-     "weight": 0.01740425898154182,
+     "weight": 0.017830603331940593,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129886174",
      "countryOfRisk": "France"
     },
-    "weight": 0.01740425898154182
+    "weight": 0.017830603331940593
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 17251600.0,
+     "date": "2026-12-28",
+     "quantity": 17720600.0,
      "bbg": "DQ9247452",
      "name": "FRENCH REPUBL BTF % 07Apr27",
-     "weight": 0.017375613499514136,
+     "weight": 0.017794740179712717,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129704161",
      "countryOfRisk": "France"
     },
-    "weight": 0.017375613499514136
+    "weight": 0.017794740179712717
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 16910200.0,
+     "date": "2026-12-28",
+     "quantity": 17449000.0,
+     "bbg": "YI2783557",
+     "name": "KINGDOM OF SP TBIP % 04Jun27",
+     "weight": 0.01744230008003102,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "ES0L02706049",
+     "countryOfRisk": "Spain"
+    },
+    "weight": 0.01744230008003102
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 16930200.0,
      "bbg": "DN7358027",
      "name": "GOVERNMENT OF % 28Jan27",
-     "weight": 0.017137621149812324,
+     "weight": 0.01710090170428183,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "NL0015074B12",
      "countryOfRisk": "Netherlands"
     },
-    "weight": 0.017137621149812324
+    "weight": 0.01710090170428183
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 16820000.0,
+     "date": "2026-12-28",
+     "quantity": 16839000.0,
      "bbg": "DR0632973",
      "name": "REPUBLIC OF I BOT % 31Mar27",
-     "weight": 0.01695893374156928,
+     "weight": 0.016925672485328797,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "IT0005733115",
      "countryOfRisk": "Italy"
     },
-    "weight": 0.01695893374156928
+    "weight": 0.016925672485328797
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 15999800.0,
+     "date": "2026-12-28",
+     "quantity": 15973800.0,
      "bbg": "DC8973448",
      "name": "KINGDOM OF BE % 14Jan27",
-     "weight": 0.016231759016417886,
+     "weight": 0.01615218623125475,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "BE0312820922",
      "countryOfRisk": "Belgium"
     },
-    "weight": 0.016231759016417886
+    "weight": 0.01615218623125475
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 15526100.0,
+     "date": "2026-12-28",
+     "quantity": 15953100.0,
      "bbg": "DR8297498",
      "name": "FRENCH REPUBL BTF % 20Jan27",
-     "weight": 0.015739691741235608,
+     "weight": 0.01611997981371987,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129886117",
      "countryOfRisk": "France"
     },
-    "weight": 0.015739691741235608
+    "weight": 0.01611997981371987
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 15257999.999999998,
+     "date": "2026-12-28",
+     "quantity": 15732000.0,
      "bbg": "DS4410747",
      "name": "FRENCH REPUBL BTF % 03Feb27",
-     "weight": 0.015450386395995533,
+     "weight": 0.01587840095347289,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129886125",
      "countryOfRisk": "France"
     },
-    "weight": 0.015450386395995533
+    "weight": 0.01587840095347289
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 14090000.0,
+     "date": "2026-12-28",
+     "quantity": 14529000.0,
      "bbg": "DT9348627",
      "name": "FRENCH REPUBL BTF % 03Mar27",
-     "weight": 0.014234106590360947,
+     "weight": 0.014631561373940631,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129886141",
      "countryOfRisk": "France"
     },
-    "weight": 0.014234106590360947
+    "weight": 0.014631561373940631
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 13828800.000000002,
-     "bbg": "DC8973489",
-     "name": "KINGDOM OF BE % 11Mar27",
-     "weight": 0.013967063282670666,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "BE0312822944",
-     "countryOfRisk": "Belgium"
-    },
-    "weight": 0.013967063282670666
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 13578500.0,
-     "bbg": "DC8974842",
-     "name": "KINGDOM OF BE % 11Feb27",
-     "weight": 0.0137459106783295,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "BE0312821938",
-     "countryOfRisk": "Belgium"
-    },
-    "weight": 0.0137459106783295
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 13225000.0,
-     "bbg": "DT0965221",
-     "name": "FRENCH REPUBL BTF % 17Feb27",
-     "weight": 0.013376416992669586,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "FR0129886133",
-     "countryOfRisk": "France"
-    },
-    "weight": 0.013376416992669586
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 11740600.0,
+     "date": "2026-12-28",
+     "quantity": 14349600.0,
      "bbg": "DQ2381712",
      "name": "GOVERNMENT OF % 25Feb27",
-     "weight": 0.011871717721162545,
+     "weight": 0.01446186251750339,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "NL0015074CG7",
      "countryOfRisk": "Netherlands"
     },
-    "weight": 0.011871717721162545
+    "weight": 0.01446186251750339
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 10494000.0,
-     "bbg": "DM2499455",
-     "name": "REPUBLIC OF I BOT % 31Dec26",
-     "weight": 0.010657240096391416,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "IT0005719536",
-     "countryOfRisk": "Italy"
-    },
-    "weight": 0.010657240096391416
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 10457700.0,
-     "bbg": "DC8974594",
-     "name": "KINGDOM OF BE % 08Apr27",
-     "weight": 0.010538165285317968,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "BE0312823959",
-     "countryOfRisk": "Belgium"
-    },
-    "weight": 0.010538165285317968
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 9978000.0,
-     "bbg": "DC8982449",
-     "name": "KINGDOM OF BE % 10Jun27",
-     "weight": 0.009999569854477353,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "BE0312825970",
-     "countryOfRisk": "Belgium"
-    },
-    "weight": 0.009999569854477353
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 9738100.0,
-     "bbg": "DR3134936",
-     "name": "GOVERNMENT OF % 30Mar27",
-     "weight": 0.00982118965485975,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "NL0015074EB4",
-     "countryOfRisk": "Netherlands"
-    },
-    "weight": 0.00982118965485975
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 9227000.0,
-     "bbg": "DC8982340",
-     "name": "KINGDOM OF BE % 13May27",
-     "weight": 0.009269137990366412,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "BE0312824965",
-     "countryOfRisk": "Belgium"
-    },
-    "weight": 0.009269137990366412
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 7230000.000000001,
-     "bbg": "DK7453295",
-     "name": "PORTUGAL TBIP % 21May27",
-     "weight": 0.007259016708567722,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "PTPBT1GE0046",
-     "countryOfRisk": "Portugal"
-    },
-    "weight": 0.007259016708567722
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 7043000.0,
+     "date": "2026-12-28",
+     "quantity": 14149000.000000002,
      "bbg": "YG6977860",
      "name": "FRENCH REPUBL BTF % 17Mar27",
-     "weight": 0.007106879516697204,
+     "weight": 0.014233281532698306,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "FR0129886158",
      "countryOfRisk": "France"
     },
-    "weight": 0.007106879516697204
+    "weight": 0.014233281532698306
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 6677000.0,
+     "date": "2026-12-28",
+     "quantity": 13887800.0,
+     "bbg": "DC8973489",
+     "name": "KINGDOM OF BE % 11Mar27",
+     "weight": 0.01398050988117643,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "BE0312822944",
+     "countryOfRisk": "Belgium"
+    },
+    "weight": 0.01398050988117643
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 13638500.0,
+     "bbg": "DC8974842",
+     "name": "KINGDOM OF BE % 11Feb27",
+     "weight": 0.013760824316079875,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "BE0312821938",
+     "countryOfRisk": "Belgium"
+    },
+    "weight": 0.013760824316079875
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 13638000.000000002,
+     "bbg": "DT0965221",
+     "name": "FRENCH REPUBL BTF % 17Feb27",
+     "weight": 0.013749154320856685,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "FR0129886133",
+     "countryOfRisk": "France"
+    },
+    "weight": 0.013749154320856685
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 10542000.0,
+     "bbg": "DM2499455",
+     "name": "REPUBLIC OF I BOT % 31Dec26",
+     "weight": 0.01067095169996929,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "IT0005719536",
+     "countryOfRisk": "Italy"
+    },
+    "weight": 0.01067095169996929
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 10405700.0,
+     "bbg": "DC8974594",
+     "name": "KINGDOM OF BE % 08Apr27",
+     "weight": 0.01045098725299807,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "BE0312823959",
+     "countryOfRisk": "Belgium"
+    },
+    "weight": 0.01045098725299807
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 10022000.0,
+     "bbg": "DC8982449",
+     "name": "KINGDOM OF BE % 10Jun27",
+     "weight": 0.010011142957982146,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "BE0312825970",
+     "countryOfRisk": "Belgium"
+    },
+    "weight": 0.010011142957982146
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 9679100.0,
+     "bbg": "DR3134936",
+     "name": "GOVERNMENT OF % 30Mar27",
+     "weight": 0.009728782718026487,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "NL0015074EB4",
+     "countryOfRisk": "Netherlands"
+    },
+    "weight": 0.009728782718026487
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 9269000.0,
+     "bbg": "DC8982340",
+     "name": "KINGDOM OF BE % 13May27",
+     "weight": 0.009281276849844979,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "BE0312824965",
+     "countryOfRisk": "Belgium"
+    },
+    "weight": 0.009281276849844979
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 7256000.0,
+     "bbg": "DK7453295",
+     "name": "PORTUGAL TBIP % 21May27",
+     "weight": 0.007261670031190646,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "PTPBT1GE0046",
+     "countryOfRisk": "Portugal"
+    },
+    "weight": 0.007261670031190646
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 6709999.999999999,
      "bbg": "DG6620364",
      "name": "PORTUGAL TBIP % 19Mar27",
-     "weight": 0.00673967751959178,
+     "weight": 0.00675083810577292,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "PTPBTFGE0069",
      "countryOfRisk": "Portugal"
     },
-    "weight": 0.00673967751959178
+    "weight": 0.00675083810577292
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 5547800.0,
-     "bbg": "YI0814875",
-     "name": "PORTUGAL TBIP % 22Jan27",
-     "weight": 0.005624622569921318,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "PTPBTZGE0032",
-     "countryOfRisk": "Portugal"
-    },
-    "weight": 0.005624622569921318
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 5033000.0,
-     "bbg": "DS5220855",
-     "name": "GOVERNMENT OF % 29Apr27",
-     "weight": 0.005065293686461022,
-     "currency": "EUR",
-     "type": "TREASURY_BILL",
-     "sector": "Government",
-     "isin": "NL0015074ER0",
-     "countryOfRisk": "Netherlands"
-    },
-    "weight": 0.005065293686461022
-   },
-   {
-    "compositionCharacteristics": {
-     "date": "2026-12-22",
-     "quantity": 3646000.0,
+     "date": "2026-12-28",
+     "quantity": 6179000.000000001,
      "bbg": "YG4308613",
      "name": "GOVERNMENT OF % 28May27",
-     "weight": 0.003658993955473941,
+     "weight": 0.006180560345965697,
      "currency": "EUR",
      "type": "TREASURY_BILL",
      "sector": "Government",
      "isin": "NL0015074GT1",
      "countryOfRisk": "Netherlands"
     },
-    "weight": 0.003658993955473941
+    "weight": 0.006180560345965697
    },
    {
     "compositionCharacteristics": {
-     "date": "2026-12-22",
+     "date": "2026-12-28",
+     "quantity": 5473800.0,
+     "bbg": "YI0814875",
+     "name": "PORTUGAL TBIP % 22Jan27",
+     "weight": 0.0055314969229130415,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "PTPBTZGE0032",
+     "countryOfRisk": "Portugal"
+    },
+    "weight": 0.0055314969229130415
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
+     "quantity": 5056000.0,
+     "bbg": "DS5220855",
+     "name": "GOVERNMENT OF % 29Apr27",
+     "weight": 0.005070636956766581,
+     "currency": "EUR",
+     "type": "TREASURY_BILL",
+     "sector": "Government",
+     "isin": "NL0015074ER0",
+     "countryOfRisk": "Netherlands"
+    },
+    "weight": 0.005070636956766581
+   },
+   {
+    "compositionCharacteristics": {
+     "date": "2026-12-28",
      "quantity": 1.0,
      "bbg": null,
      "name": null,
-     "weight": -5.5841879035468584e-05,
+     "weight": -0.0001227897791814362,
      "currency": "EUR",
      "type": "CASH",
      "sector": null,
      "isin": null,
      "countryOfRisk": null
     },
-    "weight": -5.5841879035468584e-05
+    "weight": -0.0001227897791814362
    }
   ]
  },
@@ -1147,7 +1133,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 17Feb27",
      "weight": 0.0,
-     "adjustedWeight": 0.03850845226551,
+     "adjustedWeight": 0.03850355254933,
      "additionalProperties": {
       "quantity": 38176900.0,
       "bbg": "YI9384433",
@@ -1160,9 +1146,9 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 13Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.03747706743259,
+     "adjustedWeight": 0.03747380813945,
      "additionalProperties": {
-      "quantity": 37056200.0,
+      "quantity": 37056199.99999999,
       "bbg": "DC7515943",
       "currency": "EUR",
       "sector": "Government",
@@ -1173,7 +1159,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 17Mar27",
      "weight": 0.0,
-     "adjustedWeight": 0.03616518810503,
+     "adjustedWeight": 0.03616318390503,
      "additionalProperties": {
       "quantity": 35932100.0,
       "bbg": "DG5073300",
@@ -1186,9 +1172,9 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 12May27",
      "weight": 0.0,
-     "adjustedWeight": 0.03037359143298,
+     "adjustedWeight": 0.03037038791672,
      "additionalProperties": {
-      "quantity": 30320000.0,
+      "quantity": 30320000.000000004,
       "bbg": "DK2385534",
       "currency": "EUR",
       "sector": "Government",
@@ -1199,9 +1185,9 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 14Apr27",
      "weight": 0.0,
-     "adjustedWeight": 0.02931350047341,
+     "adjustedWeight": 0.02931041903454,
      "additionalProperties": {
-      "quantity": 29193600.0,
+      "quantity": 29193600.000000004,
       "bbg": "DH9646836",
       "currency": "EUR",
       "sector": "Government",
@@ -1212,7 +1198,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 24Mar27",
      "weight": 0.0,
-     "adjustedWeight": 0.0250362012374,
+     "adjustedWeight": 0.02504027274043,
      "additionalProperties": {
       "quantity": 24911400.0,
       "bbg": "DH0962844",
@@ -1225,7 +1211,7 @@
     {
      "aggregationName": "REPUBLIC OF I BOT % 29Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.0246256709126,
+     "adjustedWeight": 0.02462283321128,
      "additionalProperties": {
       "quantity": 24379000.0,
       "bbg": "DN6634741",
@@ -1238,7 +1224,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 21Apr27",
      "weight": 0.0,
-     "adjustedWeight": 0.02433734891956,
+     "adjustedWeight": 0.02434184425949,
      "additionalProperties": {
       "quantity": 24274300.0,
       "bbg": "DI8991488",
@@ -1251,9 +1237,9 @@
     {
      "aggregationName": "REPUBLIC OF I BOT % 14Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.02339477745591,
+     "adjustedWeight": 0.02339171442442,
      "additionalProperties": {
-      "quantity": 23133999.999999996,
+      "quantity": 23134000.0,
       "bbg": "DC8268088",
       "currency": "EUR",
       "sector": "Government",
@@ -1264,7 +1250,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 27Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.02333666779627,
+     "adjustedWeight": 0.02334007149209,
      "additionalProperties": {
       "quantity": 23111900.0,
       "bbg": "YI3549247",
@@ -1281,26 +1267,26 @@
    "breakDownData": [
     {
      "aggregationName": "A+",
-     "weight": 0.43430126727161,
-     "adjustedWeight": 0.43430126727161,
+     "weight": 0.43435521868248,
+     "adjustedWeight": 0.43435521868248,
      "additionalProperties": null
     },
     {
      "aggregationName": "AAA",
-     "weight": 0.24679005906621,
-     "adjustedWeight": 0.24679005906621,
+     "weight": 0.24675826411184,
+     "adjustedWeight": 0.24675826411184,
      "additionalProperties": null
     },
     {
      "aggregationName": "BBB+",
-     "weight": 0.19782573517546,
-     "adjustedWeight": 0.19782573517546,
+     "weight": 0.19780284069732,
+     "adjustedWeight": 0.19780284069732,
      "additionalProperties": null
     },
     {
      "aggregationName": "A",
-     "weight": 0.12108293848672,
-     "adjustedWeight": 0.12108293848672,
+     "weight": 0.12108367650835,
+     "adjustedWeight": 0.12108367650835,
      "additionalProperties": null
     }
    ]
@@ -1321,44 +1307,44 @@
    "breakDownData": [
     {
      "aggregationName": "France",
-     "weight": 0.34112018933563,
-     "adjustedWeight": 0.34112018933563,
+     "weight": 0.34118572639465,
+     "adjustedWeight": 0.34118572639465,
      "additionalProperties": null
     },
     {
      "aggregationName": "Italy",
-     "weight": 0.19782573517546,
-     "adjustedWeight": 0.19782573517546,
+     "weight": 0.19780284069732,
+     "adjustedWeight": 0.19780284069732,
      "additionalProperties": null
     },
     {
      "aggregationName": "Germany",
-     "weight": 0.19424515554155,
-     "adjustedWeight": 0.19424515554155,
+     "weight": 0.19422197078915,
+     "adjustedWeight": 0.19422197078915,
      "additionalProperties": null
     },
     {
      "aggregationName": "Spain",
-     "weight": 0.12108293848672,
-     "adjustedWeight": 0.12108293848672,
+     "weight": 0.12108367650835,
+     "adjustedWeight": 0.12108367650835,
      "additionalProperties": null
     },
     {
      "aggregationName": "Belgium",
-     "weight": 0.07363709348849,
-     "adjustedWeight": 0.07363709348849,
+     "weight": 0.07362788673738,
+     "adjustedWeight": 0.07362788673738,
      "additionalProperties": null
     },
     {
      "aggregationName": "Netherlands",
-     "weight": 0.05254490352466,
-     "adjustedWeight": 0.05254490352466,
+     "weight": 0.05253629332269,
+     "adjustedWeight": 0.05253629332269,
      "additionalProperties": null
     },
     {
      "aggregationName": "Portugal",
-     "weight": 0.01954398444749,
-     "adjustedWeight": 0.01954398444749,
+     "weight": 0.01954160555045,
+     "adjustedWeight": 0.01954160555045,
      "additionalProperties": null
     }
    ]
@@ -1369,7 +1355,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 17Feb27",
      "weight": 0.0,
-     "adjustedWeight": 0.03913788115806,
+     "adjustedWeight": 0.0384965875151,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "YI9384433",
@@ -1382,7 +1368,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 13Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.03808610877468,
+     "adjustedWeight": 0.03746736430905,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DC7515943",
@@ -1395,7 +1381,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 17Mar27",
      "weight": 0.0,
-     "adjustedWeight": 0.03675566605116,
+     "adjustedWeight": 0.03615757086351,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DG5073300",
@@ -1408,7 +1394,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 12May27",
      "weight": 0.0,
-     "adjustedWeight": 0.03086929388608,
+     "adjustedWeight": 0.03036590672649,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DK2385534",
@@ -1421,7 +1407,7 @@
     {
      "aggregationName": "FEDERAL REPUB TBIP % 14Apr27",
      "weight": 0.0,
-     "adjustedWeight": 0.02979760237551,
+     "adjustedWeight": 0.02930482670037,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DH9646836",
@@ -1434,7 +1420,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 24Mar27",
      "weight": 0.0,
-     "adjustedWeight": 0.02546023198995,
+     "adjustedWeight": 0.02504060795773,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DH0962844",
@@ -1447,7 +1433,7 @@
     {
      "aggregationName": "REPUBLIC OF I BOT % 29Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.02503328019513,
+     "adjustedWeight": 0.02461895538638,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DN6634741",
@@ -1460,7 +1446,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 21Apr27",
      "weight": 0.0,
-     "adjustedWeight": 0.02474556298753,
+     "adjustedWeight": 0.0243408810914,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DI8991488",
@@ -1473,7 +1459,7 @@
     {
      "aggregationName": "REPUBLIC OF I BOT % 14Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.0237728952808,
+     "adjustedWeight": 0.02338805241368,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "DC8268088",
@@ -1486,7 +1472,7 @@
     {
      "aggregationName": "FRENCH REPUBL BTF % 27Jan27",
      "weight": 0.0,
-     "adjustedWeight": 0.02373309614199,
+     "adjustedWeight": 0.02333931444059,
      "additionalProperties": {
       "quantity": 0.0,
       "bbg": "YI3549247",
@@ -1503,20 +1489,20 @@
    "breakDownData": [
     {
      "aggregationName": "A",
-     "weight": 0.55424497752859,
-     "adjustedWeight": 0.55424497752859,
+     "weight": 0.55546014838726,
+     "adjustedWeight": 0.55546014838726,
      "additionalProperties": null
     },
     {
      "aggregationName": "AAA",
-     "weight": 0.25085762736654,
-     "adjustedWeight": 0.25085762736654,
+     "weight": 0.24674574250063,
+     "adjustedWeight": 0.24674574250063,
      "additionalProperties": null
     },
     {
      "aggregationName": "BBB",
-     "weight": 0.19489739510487,
-     "adjustedWeight": 0.19489739510487,
+     "weight": 0.1977941091121,
+     "adjustedWeight": 0.1977941091121,
      "additionalProperties": null
     }
    ]
@@ -1537,44 +1523,44 @@
    "breakDownData": [
     {
      "aggregationName": "France",
-     "weight": 0.33644927400991,
-     "adjustedWeight": 0.33644927400991,
-     "additionalProperties": null
-    },
-    {
-     "aggregationName": "Germany",
-     "weight": 0.19744615955873,
-     "adjustedWeight": 0.19744615955873,
+     "weight": 0.34121979014301,
+     "adjustedWeight": 0.34121979014301,
      "additionalProperties": null
     },
     {
      "aggregationName": "Italy",
-     "weight": 0.19489739510487,
-     "adjustedWeight": 0.19489739510487,
+     "weight": 0.1977941091121,
+     "adjustedWeight": 0.1977941091121,
+     "additionalProperties": null
+    },
+    {
+     "aggregationName": "Germany",
+     "weight": 0.19421222478666,
+     "adjustedWeight": 0.19421222478666,
      "additionalProperties": null
     },
     {
      "aggregationName": "Spain",
-     "weight": 0.12307209865406,
-     "adjustedWeight": 0.12307209865406,
+     "weight": 0.12107683373866,
+     "adjustedWeight": 0.12107683373866,
      "additionalProperties": null
     },
     {
      "aggregationName": "Belgium",
-     "weight": 0.07485158351517,
-     "adjustedWeight": 0.07485158351517,
+     "weight": 0.07362408953166,
+     "adjustedWeight": 0.07362408953166,
      "additionalProperties": null
     },
     {
      "aggregationName": "Netherlands",
-     "weight": 0.05341146780781,
-     "adjustedWeight": 0.05341146780781,
+     "weight": 0.05253351771397,
+     "adjustedWeight": 0.05253351771397,
      "additionalProperties": null
     },
     {
      "aggregationName": "Portugal",
-     "weight": 0.01987202134944,
-     "adjustedWeight": 0.01987202134944,
+     "weight": 0.01953943497394,
+     "adjustedWeight": 0.01953943497394,
      "additionalProperties": null
     }
    ]
