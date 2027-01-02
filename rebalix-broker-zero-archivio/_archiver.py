@@ -13,7 +13,12 @@ Fail-soft per fonte: se una fonte non risponde o il conteggio è anomalo
 quel broker e si segnala l'errore nel battito del guardiano — mai pubblicare un
 crollo che in realtà è un cambio di formato della fonte.
 
-Uso: python3 _archiver.py [--dry-run] [--force] [--no-deploy]
+Stato per fonte (gen 2027): `fonti` in broker-zero-counts.json distingue, per ogni
+elenco (Directa: PAC e acquisti singoli separati), ultimo tentativo, ultima
+acquisizione riuscita, data dichiarata dalla fonte ed esito. Un tentativo fallito
+conserva dati E data dell'ultima riuscita. `updated` e' solo la data di elaborazione.
+
+Uso: python3 _archiver.py [--dry-run] [--force] [--no-deploy] [--solo=unita,unita]
 Cadenza: SETTIMANALE dal 14 ago 2026 (timer systemd sulla VPS; prima: mensile).
 Le liste cambiano anche a metà mese e il deploy parte solo se qualcosa è
 cambiato davvero, quindi girare più spesso costa zero e riduce la finestra
@@ -35,6 +40,8 @@ PDFTOTEXT = shutil.which("pdftotext") or "/opt/homebrew/bin/pdftotext"
 DRY = "--dry-run" in sys.argv
 FORCE = "--force" in sys.argv
 NO_DEPLOY = "--no-deploy" in sys.argv
+# --solo: interroga solo queste unita'; le altre tengono dati E stato, senza risultare tentate
+SOLO = next((set(a.split("=", 1)[1].split(",")) for a in sys.argv if a.startswith("--solo=")), None)
 TODAY = datetime.date.today()
 YM = f"{TODAY:%Y-%m}"
 SNAPDIR = os.path.join(ARCHIVE, "snapshots", YM)
@@ -43,7 +50,7 @@ ISIN_RE = re.compile(r"\b([A-Z]{2}[A-Z0-9]{9}[0-9])\b")
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15"}
 
 # soglie di sanità: sotto il minimo assoluto (o <60% del giro prima) la fonte è "sospetta"
-MIN_COUNTS = {"fineco": 100, "moneyfarm": 200, "bgsaxo": 100, "directa": 400, "xtb": 500}
+MIN_COUNTS = {"fineco": 100, "moneyfarm": 200, "bgsaxo": 100, "directa_pac": 400, "directa_spot": 400, "xtb": 500}
 
 def log(msg):
     line = f"{datetime.datetime.now():%Y-%m-%d %H:%M}  {msg}"
@@ -83,11 +90,20 @@ def parse_data_it(s):
 # ── Parser per fonte: ognuno ritorna (entries_broker, names) ──────────────────
 # entries_broker: {isin: [[canale, soglia, scadenza], ...]} — il broker id lo aggiunge il chiamante.
 
+LISTA_FINO = {}  # unita' -> ultimo giorno di validita' scritto nella lista (solo liste a periodo)
+
+def fine_periodo(txt):
+    """'... in promozione dal 01.12.2026 al 31.12.2026' -> '2026-12-31'. Con sezioni a date
+    diverse vale la PRIMA che finisce; None se la lista non dichiara un periodo."""
+    date = re.findall(r"promozione\s+dal\s+\d{2}\.\d{2}\.\d{4}\s+al\s+(\d{2})\.(\d{2})\.(\d{4})", txt)
+    return min(f"{a}-{m}-{g}" for g, m, a in date) if date else None
+
 def src_fineco(snap):
     pdf = os.path.join(snap, "fineco-promo.pdf")
     fetch("https://images.fineco.it/cms/mail/immagini/docs/2022_Promo_ETF/PromoETFZeroCommissioni_Lista.pdf",
           pdf, min_size=50_000)
     txt = pdf_text(pdf)
+    LISTA_FINO["fineco"] = fine_periodo(txt)
     entries, names = {}, {}
     for line in txt.splitlines():
         m = ISIN_RE.search(line)
@@ -157,7 +173,7 @@ def src_moneyfarm(snap):
 
 def src_bgsaxo(snap):
     dest = os.path.join(snap, "bgsaxo-list.html")
-    data = fetch("https://www.bgsaxo.it/rates-and-conditions/autoinvest-etf-list", dest,
+    data = fetch("https://www.home.saxo/it-it/rates-and-conditions/autoinvest-etf-list", dest,
                  min_size=20_000, timeout=300).decode("utf-8", errors="ignore")
     entries, names = {}, {}
     for m in re.finditer(r"<td>([^<]{8,90})</td><td>([A-Z]{2}[A-Z0-9]{9}[0-9])</td>", data):
@@ -168,53 +184,69 @@ def src_bgsaxo(snap):
 
 DIRECTA_SPOT_SKIP = ("VONTOBEL", "BNP PARIBAS")  # accordi-certificati: fuori perimetro ETF
 
-def src_directa(snap):
+# Gen 2027: le API v1 rispondono 410 dal 29/10/2026. Le v2 sono quelle usate dal sito nuovo.
+# EMIT=ALL e' essenziale: senza, la risposta e' l'elenco dei FILTRI per emittente.
+DIRECTA_API = "https://www.directa.it/api/v2/tabelle/{}?EMIT=ALL"
+
+def directa_righe(snap, tabella, campi):
+    grezzo = fetch(DIRECTA_API.format(tabella), os.path.join(snap, f"directa-{tabella}.json"), timeout=120)
+    rows = json.loads(grezzo)
+    if not isinstance(rows, list) or not rows or not all(isinstance(r, dict) for r in rows):
+        raise RuntimeError(f"Directa {tabella}: la risposta non e' un elenco")
+    manca = [c for c in campi if any(c not in r for r in rows)]
+    if manca:
+        raise RuntimeError(f"Directa {tabella}: campi assenti {manca} (filtri al posto degli strumenti?)")
+    buone = [r for r in rows if ISIN_RE.fullmatch(r["Isin"] or "")]
+    if len(buone) != len(rows):
+        log(f"[directa_{tabella}] {len(rows) - len(buone)} righe senza ISIN valido, escluse")
+    return buone
+
+def directa_soglia(v):
+    """Euro interi, oppure None se la fonte non indica la soglia (scrive proprio «None»)."""
+    if v is None or str(v).strip() in ("", "None"):
+        return None
+    n = float(v)
+    if n < 0 or n != int(n):
+        raise RuntimeError(f"Directa feezero: soglia illeggibile {v!r}")
+    return int(n)
+
+def directa_scadenza(v):
+    v = (v or "").strip()
+    if not v or re.fullmatch(r"20\d\d-\d\d-\d\d", v):
+        return v
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d\d)", v)
+    if not m:
+        raise RuntimeError(f"Directa feezero: scadenza illeggibile {v!r}")
+    return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+
+def src_directa_pac(snap):
     entries, names = {}, {}
-    emits = json.loads(fetch("https://www.directa.it/api/v1/tabelle/pac", timeout=60))
-    if not DRY:
-        json.dump(emits, open(os.path.join(snap, "directa-pac-emittenti.json"), "w"))
-    pac_isins = set()
-    for e in emits:
-        rows = json.loads(fetch(f"https://www.directa.it/api/v1/tabelle/pac?EMIT={e['EMIT']}", timeout=60))
-        if not DRY:
-            json.dump(rows, open(os.path.join(snap, f"directa-pac-{e['EMIT']}.json"), "w"))
-        for row in rows:
-            isin = row.get("Isin", "")
-            if ISIN_RE.fullmatch(isin or ""):
-                pac_isins.add(isin)
-                entries.setdefault(isin, []).append(["pac", 0, ""])
-                if row.get("Descrizione"):
-                    names.setdefault(isin, row["Descrizione"][:80])
-    idx = fetch("https://www1.directatrading.com/trading/cwzerc?USER=I",
-                os.path.join(snap, "directa-spot-index.html"), min_size=3_000, timeout=90
-                ).decode("utf-8", errors="ignore")
-    rows = re.findall(r'<A href="(/trading/detcwc\?USER=I&EMIT=[^"]+)"[^>]*>\s*<i>([^<]+)</i>'
-                      r'.*?<td align="center"[^>]*>\s*([\d/]+)\s*</td>\s*<td align="right"[^>]*>\s*([\d\.]+)\s*</td>',
-                      idx, re.S)
-    if len(rows) < 10:
-        raise RuntimeError(f"indice spot Directa: solo {len(rows)} accordi (formato cambiato?)")
-    seen = set()
-    for href, nome, scad, soglia in rows:
-        if any(nome.strip().upper().startswith(s) for s in DIRECTA_SPOT_SKIP):
+    for r in directa_righe(snap, "pac", ("Isin", "Descrizione")):
+        entries.setdefault(r["Isin"], [["pac", 0, ""]])
+        if r["Descrizione"]:
+            names.setdefault(r["Isin"], r["Descrizione"][:80])
+    return entries, names
+
+def src_directa_spot(snap):
+    """Una riga per ogni condizione DISTINTA (soglia, scadenza) dello stesso ISIN. La sigla non
+    entra: dove le soglie sono due (GraniteShares) la fonte ripete la stessa sigla su entrambe."""
+    cond, names = {}, {}
+    for r in directa_righe(snap, "feezero", ("Isin", "EMIT", "Descrizione", "Scadenza",
+                                             "Soglia_minima", "Solo_in_acquisto")):
+        if r["EMIT"].strip().upper().startswith(DIRECTA_SPOT_SKIP):
             continue
-        url = "https://www1.directatrading.com" + htmllib.unescape(href)
-        if url in seen:
-            continue
-        seen.add(url)
-        d, mth, y = scad.split("/")
-        fine = f"{y}-{mth}-{d}"
-        t_eur = int(soglia.replace(".", ""))
-        sub = fetch(url, os.path.join(snap, f"directa-spot-{re.sub('[^A-Za-z0-9]', '_', nome.strip())[:30]}.html"),
-                    min_size=800, timeout=60).decode("utf-8", errors="ignore")
-        for isin in set(ISIN_RE.findall(sub)):
-            prev = [x for x in entries.get(isin, []) if x[0] == "spot"]
-            if prev:
-                if t_eur < prev[0][1]:
-                    prev[0][1], prev[0][2] = t_eur, fine
-            else:
-                entries.setdefault(isin, []).append(["spot", t_eur, fine])
-        time.sleep(1)  # gentilezza verso il server
-    return entries, names, len(pac_isins)
+        # i testi del sito dicono «sugli acquisti»: una condizione diversa va guardata prima
+        if str(r["Solo_in_acquisto"]).lower() != "true":
+            raise RuntimeError(f"Directa feezero: {r['Isin']} non e' «solo in acquisto»: condizione nuova da gestire")
+        k = (directa_soglia(r["Soglia_minima"]), directa_scadenza(r["Scadenza"]))
+        cond.setdefault(r["Isin"], {}).setdefault(k)
+        if r["Descrizione"]:
+            names.setdefault(r["Isin"], r["Descrizione"][:80])
+    entries = {}
+    for isin, c in cond.items():
+        ordinate = sorted(c, key=lambda k: (k[0] is None, k[0] or 0, k[1]))
+        entries[isin] = [["spot", t, e] for t, e in ordinate]
+    return entries, names
 
 def src_xtb(snap):
     docs = fetch("https://www.xtb.com/it/specifiche-dello-strumento/documenti", timeout=90
@@ -247,6 +279,38 @@ def src_xtb(snap):
         except StopIteration:
             pass
     return entries, names
+
+# ── Unita' di acquisizione e stato per fonte ──────────────────────────────────
+# (unita', broker, canali, funzione). Directa ha due elenchi indipendenti: uno puo'
+# riuscire e l'altro no, e ciascuno tiene i propri dati e la propria data.
+UNITA = [
+    ("fineco", "fineco", ["both"], src_fineco),
+    ("moneyfarm", "moneyfarm", ["pac", "spot"], src_moneyfarm),
+    ("bgsaxo", "bgsaxo", ["pac"], src_bgsaxo),
+    ("directa_pac", "directa", ["pac"], src_directa_pac),
+    ("directa_spot", "directa", ["spot"], src_directa_spot),
+    ("xtb", "xtb", ["both"], src_xtb),
+]
+
+def fonti_note(state, counts):
+    """Per ogni unita' lo stato piu' recente fra _state.json e il file del repo."""
+    note = {}
+    for origine in (counts.get("fonti") or {}, state.get("fonti") or {}):
+        for u, f in origine.items():
+            if u not in note or (f.get("ultimo_tentativo") or "") >= (note[u].get("ultimo_tentativo") or ""):
+                note[u] = f
+    return note
+
+def stato_fonte(prima, broker, canali, riuscita):
+    return {
+        "broker": broker,
+        "canali": canali,
+        "ultimo_tentativo": TODAY.isoformat(),
+        "ultima_riuscita": TODAY.isoformat() if riuscita else (prima or {}).get("ultima_riuscita"),
+        # nessuna delle fonti attuali dichiara una data dell'elenco: null, mai dedotta
+        "data_dichiarata": None if riuscita else (prima or {}).get("data_dichiarata"),
+        "esito": "ok" if riuscita else "fallito",
+    }
 
 # ── Guardiano ─────────────────────────────────────────────────────────────────
 
@@ -347,52 +411,66 @@ def main():
         if giorni < 4:  # cadenza settimanale: il RunAtLoad/riavvio non deve raddoppiare i giri
             log(f"ultimo giro ok {last_ok} ({giorni}g fa) — niente da fare (usa --force per rifare)")
             return
+    if SOLO is not None and not SOLO <= {u for u, *_ in UNITA}:
+        raise SystemExit(f"--solo: unita' sconosciute {sorted(SOLO - {u for u, *_ in UNITA})}")
     os.makedirs(SNAPDIR, exist_ok=True)
     log(f"=== giro {YM} avviato (dry={DRY}) ===")
 
     old = json.load(open(os.path.join(REPO, INDEX_REL)))
+    old_counts = json.load(open(os.path.join(REPO, COUNTS_REL)))
     old_by_broker = {}
     for isin, rows in old["entries"].items():
-        for b, c, t, e in rows:
-            old_by_broker.setdefault(b, {}).setdefault(isin, []).append([c, t, e])
+        for b, *resto in rows:
+            old_by_broker.setdefault(b, {}).setdefault(isin, []).append(resto)
 
     modules, errori = {}, 0
     fresh = {}
-    directa_pac_count = None
+    prima = fonti_note(state, old_counts)
+    fonti = {}
 
-    for broker, fn in [("fineco", src_fineco), ("moneyfarm", src_moneyfarm),
-                       ("bgsaxo", src_bgsaxo), ("directa", src_directa), ("xtb", src_xtb)]:
+    for unita, broker, canali, fn in UNITA:
+        vecchi = {}
+        for isin, rows in old_by_broker.get(broker, {}).items():
+            mie = [r for r in rows if r[0] in canali]
+            if mie:
+                vecchi[isin] = mie
+        if SOLO is not None and unita not in SOLO:
+            fresh[unita] = (vecchi, {})
+            if unita in prima:
+                fonti[unita] = prima[unita]
+            continue
         try:
-            out = fn(SNAPDIR)
-            if broker == "directa":
-                entries, names, directa_pac_count = out
-            else:
-                entries, names = out
-            prev_n = len(old_by_broker.get(broker, {}))
-            if len(entries) < MIN_COUNTS[broker] or (prev_n and len(entries) < 0.6 * prev_n):
+            entries, names = fn(SNAPDIR)
+            prev_n = len(vecchi)
+            if len(entries) < MIN_COUNTS[unita] or (prev_n and len(entries) < 0.6 * prev_n):
                 raise RuntimeError(f"conteggio anomalo: {len(entries)} (prima {prev_n}) — formato cambiato?")
-            fresh[broker] = (entries, names)
-            modules[broker] = True
-            log(f"[{broker}] ok: {len(entries)} ISIN")
+            fresh[unita] = (entries, names)
+            modules[unita] = True
+            log(f"[{unita}] ok: {len(entries)} ISIN")
         except Exception as e:
-            log(f"!! [{broker}] {e} — TENGO il dato del giro precedente")
-            modules[broker] = False
+            log(f"!! [{unita}] {e} — TENGO il dato del giro precedente")
+            modules[unita] = False
             errori += 1
-            fresh[broker] = (old_by_broker.get(broker, {}), {})
-            if broker == "directa":
-                directa_pac_count = None
+            fresh[unita] = (vecchi, {})
+        fonti[unita] = stato_fonte(prima.get(unita), broker, canali, modules[unita])
+        fino = LISTA_FINO.get(unita) if modules[unita] else (prima.get(unita) or {}).get("lista_fino")
+        if fino:
+            fonti[unita]["lista_fino"] = fino
 
-    # ricompone indice: entries {isin: [[b,c,t,e],...]} + nomi (precedenza: directa, bgsaxo, moneyfarm, fineco, xtb)
+    # ricompone indice: entries {isin: [[b,c,t,e],...]} + nomi
     entries, names = {}, {}
-    for broker in ["fineco", "moneyfarm", "bgsaxo", "directa", "xtb"]:
-        for isin, rows in fresh[broker][0].items():
-            for c, t, e in rows:
-                entries.setdefault(isin, []).append([broker, c, t, e])
-    for broker in ["directa", "bgsaxo", "moneyfarm", "fineco", "xtb"]:
-        for isin, nm in fresh[broker][1].items():
+    for unita, broker, _, _ in UNITA:
+        for isin, rows in fresh[unita][0].items():
+            for r in rows:
+                entries.setdefault(isin, []).append([broker, *r])
+    for unita in ["directa_pac", "bgsaxo", "moneyfarm", "fineco", "xtb"]:
+        for isin, nm in fresh[unita][1].items():
             if isin in entries:
                 names.setdefault(isin, nm)
     for isin, nm in old.get("names", {}).items():  # non perdere nomi già noti
+        if isin in entries:
+            names.setdefault(isin, nm)
+    for isin, nm in fresh["directa_spot"][1].items():  # per ultimi: la fonte li tronca a 30 caratteri
         if isin in entries:
             names.setdefault(isin, nm)
 
@@ -400,17 +478,27 @@ def main():
     diff = {}
     for broker in ["fineco", "moneyfarm", "bgsaxo", "directa", "xtb"]:
         old_set = set(old_by_broker.get(broker, {}))
-        new_set = set(fresh[broker][0])
+        new_set = {i for u, b, _, _ in UNITA if b == broker for i in fresh[u][0]}
         added, removed = len(new_set - old_set), len(old_set - new_set)
         if added or removed:
             diff[broker] = {"in": added, "out": removed}
             log(f"[diff] {broker}: +{added} −{removed}")
 
-    changed = dict(sorted(entries.items())) != dict(sorted(old["entries"].items()))
+    # Si pubblica se cambiano le liste oppure l'ESITO di una fonte (riuscita↔fallita). Se cambia
+    # solo la data di una verifica riuscita non parte un deploy: la data nuova resta in
+    # _state.json e quella sul sito e' al piu' prudente, mai piu' recente del vero.
+    # Cambia anche se la lista a periodo viene rinnovata con gli stessi titoli: senza, il sito
+    # continuerebbe a darla per finita.
+    def esiti(f):
+        return {u: (v.get("esito"), v.get("lista_fino")) for u, v in f.items()}
+    changed = (dict(sorted(entries.items())) != dict(sorted(old["entries"].items()))
+               or esiti(fonti) != esiti(old_counts.get("fonti") or {}))
+    state["fonti"] = fonti
     if not changed:
         log("liste invariate rispetto al giro precedente — indice fermo, nessun deploy")
         if not DRY:
-            state["last_ok"] = TODAY.isoformat()
+            if SOLO is None:  # un giro parziale non deve far saltare quello settimanale
+                state["last_ok"] = TODAY.isoformat()
             json.dump(state, open(state_path, "w"))
         send_heartbeat(errori, {**modules, "deploy": True}, old["updated"])
         log("=== giro completato (invariato) ===")
@@ -420,12 +508,12 @@ def main():
         "updated": TODAY.isoformat(),
         "counts": {
             "fineco": len(fresh["fineco"][0]),
-            "directa": directa_pac_count if directa_pac_count is not None
-                       else json.load(open(os.path.join(REPO, COUNTS_REL)))["counts"]["directa"],
+            "directa": len(fresh["directa_pac"][0]),
             "bgsaxo": len(fresh["bgsaxo"][0]),
             "moneyfarm": len(fresh["moneyfarm"][0]),
         },
         "diff": diff,
+        "fonti": fonti,
     }
     new_index = {"updated": TODAY.isoformat(), "entries": dict(sorted(entries.items())), "names": names}
     if DRY:
@@ -438,8 +526,9 @@ def main():
     deploy_ok = autodeploy([INDEX_REL, COUNTS_REL])
     if not deploy_ok:
         errori += 1
-    if not DRY and (errori == 0 or deploy_ok):
-        state["last_ok"] = TODAY.isoformat()
+    if not DRY:
+        if SOLO is None and (errori == 0 or deploy_ok):
+            state["last_ok"] = TODAY.isoformat()
         json.dump(state, open(state_path, "w"))
     send_heartbeat(errori, {**modules, "deploy": deploy_ok}, TODAY.isoformat())
     log(f"=== giro completato ({errori} errori) ===")

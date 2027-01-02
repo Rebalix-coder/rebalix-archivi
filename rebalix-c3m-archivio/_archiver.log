@@ -5307,3 +5307,38 @@ json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-31 10:45  !! [deploy] CANCELLO deploy-prod.sh: exit 70 (49a10374) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
 2026-12-31 10:45  [heartbeat] battito inviato
 2026-12-31 10:45  fatto (1 errori)
+2027-01-01 10:45  === giro C3M ===
+2027-01-01 10:45     composizione nuova per 2026-12-30 (54 strumenti nel paniere completo)
+2027-01-01 10:45     serie aggiornate (officialNav, adjustedBenchPrice, shareAumInMCcy)
+2027-01-01 10:45     spread registrato per 2 simboli
+2027-01-01 10:45     [retry 1/3] HTTP Error 404: Not Found
+2027-01-01 10:45     [retry 2/3] HTTP Error 404: Not Found
+2027-01-01 10:45     [retry 3/3] HTTP Error 404: Not Found
+2027-01-01 10:45     factsheet 20261231: non ancora pubblicato — si ritenta domani (lag normale Amundi)
+2027-01-01 10:45     [c3m-changes] scritto: 11 eventi registrati (1 nuovi in questo giro), stato al 2026-12-30
+2027-01-01 10:45     /home/rebalix/backups/rebalix-c3m-archivio/_scripts/gen_c3m_performance.py:55: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2027-01-01 10:45     d = datetime.datetime.utcfromtimestamp(p["date"] / 1000).date()
+2027-01-01 10:45     [c3m-performance] GOLDEN a) FALLITO 2018 fund: nostro -0.72 vs dichiarato -0.58 (Δ0.14pt) — NON scrivo
+2027-01-01 10:45     [c3m-composition] scritto: asof 2026-12-30, NAV 128.14, AUM 991.2M, France 33.61% (tetto 34.5), somma paesi 100.0%
+2027-01-01 10:45     /home/rebalix/backups/rebalix-c3m-archivio/_scripts/gen_c3m_composition.py:149: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2027-01-01 10:45     navDate: '{datetime.datetime.utcfromtimestamp(car["NAV_DATE_DISPLAYED"] / 1000).date().isoformat() if car.get("NAV_DATE_DISPLAYED") else asof}',
+2027-01-01 10:45     [c3m-tax] scritto: C3M 4 semestri (corrente 98.94% → 12.64%), XEON 11 semestri (corrente 78.08% → 15.46%)
+2027-01-01 10:45     [c3m-aum] scritto: 114 mesi 2017-07→2026-12, AUM 991M, raccolta 12m +186M, anni flussi: ['2017']…['2026']
+2027-01-01 10:45     /home/rebalix/backups/rebalix-c3m-archivio/_scripts/gen_c3m_aum.py:26: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2027-01-01 10:45     d = datetime.datetime.utcfromtimestamp(p["date"] / 1000).date()
+2027-01-01 10:45     [c3m-xeon-series] scritto: 236 mesi 2007-05→2026-12, golden ok
+2027-01-01 10:45     /home/rebalix/backups/rebalix-c3m-archivio/_scripts/gen_c3m_xeon_series.py:48: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+2027-01-01 10:45     dt = datetime.datetime.utcfromtimestamp(ts / 1000).date()
+2027-01-01 10:45     [c3m-xeon-dati] scritto: data comune 2026-12-30, 2026 parziale XEON 2.18% · se vendi 4 punti · maxDD XEON -3.69% (2022-09-14) · golden a) ok (8 anni chiusi vs API DWS)
+2027-01-01 10:45  [deploy] commit dei moduli c3m
+2027-01-01 10:45  [deploy] ── 0a · una sola esecuzione alla volta (lock) ──
+2027-01-01 10:45  [deploy] ok: lock /tmp/rebalix-deploy-prod.lock (pid 2909498)
+2027-01-01 10:45  [deploy] 
+2027-01-01 10:45  [deploy] ── 0 · prova negativa: un fallimento in pipe deve bloccare la catena ──
+2027-01-01 10:45  [deploy] ok: un comando fallito in pipe ferma la catena
+2027-01-01 10:45  [deploy] 
+2027-01-01 10:45  [deploy] ── 0b · consenso alla pubblicazione AUTOMATICA del sito ──
+2027-01-01 10:45  [deploy] FERMO (70): pubblicazione AUTOMATICA del sito NON consentita — in scripts/rilasci-automatici.conf le righe «pubblicazione_sito» sono 1 e non c'è l'unica riga esatta «pubblicazione_sito=aperta». Nessun build e nessun deploy; i dati già committati restano su main. Si apre con un commit che scrive quella riga.
+2027-01-01 10:45  !! [deploy] CANCELLO deploy-prod.sh: exit 70 (46846b09) - moduli su GitHub ma NON in produzione (voluto se suite/typecheck rossi)
+2027-01-01 10:45  [heartbeat] battito inviato
+2027-01-01 10:45  fatto (2 errori)
